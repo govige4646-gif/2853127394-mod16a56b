@@ -1,0 +1,201 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_EarthEssence" Parent="DrugBase">
+	<ThingName>地母灵液</ThingName>
+	<Tags>
+		<Tag Name = "ESSENCE" Level="1"/>
+		<Tag Name = "Item_EarthEssence" Level="1"/>
+	</Tags>
+	<MaxStack>1</MaxStack>
+	<TexPath>res\Sprs\object\object_dimulingye01</TexPath>	
+	<Desc>地壳深处的精华，呈乳白色液体，是炼制多种神丹的材料。直接服用可以大补精元，并扩充气海，从根本上大幅提高灵气最大值。多次服用，扩充气海的效果会大大降低。传说合欢岛和蜀山玉泉洞有地母灵液的泉眼。</Desc>
+	<Tags>
+		<Tag Name="Tame" Level="100"/>
+		<Tag Name="TameLing" Level="1"/>
+	</Tags>
+	<MaxHitPoints>500</MaxHitPoints>
+	<Rate>8</Rate>
+	<Beauty>10</Beauty>
+	<ElementKind>Tu</ElementKind>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>2</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="1000"/>
+				<SalePrice Value="200" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="1500" />
+				<SalePrice Value="300" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<FabaoSuffix>液,水,雾,烟,霭</FabaoSuffix>
+		<PhysicalLables>
+			<li>GreatThing_Ling</li>
+			<li>Liquid</li>
+		</PhysicalLables>
+		<Elixir>
+			<Modifier>Modifier_Item_EarthEssence</Modifier>
+			<Fesistance>0.3</Fesistance>
+		</Elixir>
+		<Food>
+			<EatDirectable>1</EatDirectable>
+			<Nutrition>0</Nutrition>
+			<Water>0</Water>
+			<PracticeNutrition>60</PracticeNutrition>		
+		</Food>	
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>15</ElementPowerWhenBeMain>
+			<LingNumberRate>0.8</LingNumberRate>
+		</BeMaterial>
+		<DevourDatas>
+			<li Name="Item_BodyPractice_ShengMingLv1" Count="5" Rate="1"/>
+			<li Name="Item_BodyPractice_ShengMingLv2" Count="1" Rate="0.25"/>
+			<li Name="Item_BodyPractice_FengShuiLing" Count="1" Rate="0.1"/>
+		</DevourDatas> 	
+	</Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>45</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Tu</Kind>
+		<Value>15</Value>         
+		<Radius>3</Radius>
+		<Failing>0.9</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_SanHuaHuangJing" Parent="DanBase">
+		<ThingName>三花黄精丸</ThingName>
+		<TexPath>res\Sprs\object_WuDangDLC\object_sanhuahuangjingwan01</TexPath>
+		<Desc>武当山秘传的丹药。服用可固定提高灵气上限。此药虽然对修为高深的修士而言比较鸡肋，但十分适合为刚入门的弟子打基础。多次服用，药效会大大降低。</Desc>	
+		<Tags>
+			<Tag Name="Item_Dan_SanHuaHuangJing" Level="1"/>
+		</Tags>	
+		<Rate>9</Rate>
+		<Beauty>5</Beauty>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>2</TalkType>
+				<BaseCount>10</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="75"/>
+					<SalePrice Value="1" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="250" />
+					<SalePrice Value="2" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="2500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Modifier_Item_SanHuaHuangJing</Modifier>
+				<Fesistance>0.3</Fesistance>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+					<Item name = "Item_WuDang_HuangJingFen" count = "30"/>
+					<Item name = "Item_CopperGrit" count = "9"/>
+					<Item name = "Item_SilverGrit" count = "9"/>
+					<Item name = "Item_EarthEssence" count = "3"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>Mu</Kind>
+			<Value>7</Value>   
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_LingYuanZhong" Parent="DanBase">
+		<MaxStack>1</MaxStack>
+		<ThingName>灵源种</ThingName>
+		<TexPath>res\Sprs\object\object_lingyuanzhong01</TexPath>
+		<Desc>以秘法将五行神药与造化玉籽合练而成的至宝，妙用无穷。埋在地下中可自动化作灵脉延展，缓慢将周围地块造化为灵土或灵水。佩戴则可以寒暑不侵，遮蔽天道，降低道行。服用可以大幅从根本上提高灵气最大值。</Desc>	
+		<Rate>12</Rate>	
+		<Beauty>25</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="5000" FriendPoint="5"/>
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="10000" />
+					<SalePrice Value="2500" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="2500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<NotFengshuiItem>0</NotFengshuiItem>
+			<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+			</PhysicalLables>
+			<Elixir>
+				<DiscipleOnly>1</DiscipleOnly>
+				<Ling>1000000</Ling>
+				<Modifier>Dan_LingYuanZhong</Modifier>
+				<Fesistance>0.7</Fesistance>
+			</Elixir>
+			<Equip>
+				<ToolModifier>Dan_LingYuanZhong_Equip</ToolModifier>
+				<TemperatureMaxAdd>500</TemperatureMaxAdd>
+				<TemperatureMinAdd>-200</TemperatureMinAdd>
+			</Equip> 	
+			<BeMade>
+				<WorkToMake>1800</WorkToMake>
+				<CostItems>
+					<Item name = "Item_ZaoHuaYuZi" count = "1"/>
+					<Item name = "Item_JinEssence" count = "1"/>
+					<Item name = "Item_MuEssence" count = "1"/>
+					<Item name = "Item_ShuiEssence" count = "1"/>
+					<Item name = "Item_HuoEssence" count = "1"/>
+					<Item name = "Item_TuEssence" count = "1"/>
+				</CostItems>
+			</BeMade> 
+			<!-- 
+			<LingPlantName>TreePear</LingPlantName>
+			-->
+		</Item>
+		<StoryBnts>
+			<li Name="埋下" Desc="将此物埋在地下。" Script="world:CastMagic(bind,'Other_BuryObject','res/Sprs/ui/icon_hand')" Icon="res/Sprs/ui/icon_hand"/>
+		</StoryBnts>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value> 
+		</Element>
+	</ThingDef>
+	
+</List></ThingDefs>

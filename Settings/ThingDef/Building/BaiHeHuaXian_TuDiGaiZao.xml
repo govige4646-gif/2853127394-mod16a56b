@@ -1,0 +1,34 @@
+﻿<ThingDefs><List>
+	
+	<ThingDef Type="Building" Name="YunXianLingTu_GaiZao" Parent="FillBase">	 
+		<Color>006550E5</Color>
+		<ThingName>蕴仙灵土改造</ThingName>
+		<Desc>将一块区域改造成蕴仙灵土</Desc>
+		<Building>
+			<FillTarrain>YunXianLingTu</FillTarrain>
+			<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+				<Item name="Item_LingWoodBlock" count="1"/>
+				</CostItems>
+			</BeMade>
+		</Building>
+	</ThingDef>
+
+	<ThingDef Type="Building" Name="YunXianLingQuan_GaiZao" Parent="FillBase">	 
+		<Color>2EE2E8FF</Color>
+		<ThingName>蕴仙灵泉</ThingName>
+		<Desc>将一块区域改造成蕴仙灵泉</Desc>
+		<Building>
+			<FillTarrain>YunXianLingQuan</FillTarrain>
+			<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+			<BeMade>
+				<WorkToMake>200</WorkToMake>
+				<CostItems>
+				<Item name="Item_LingWoodBlock" count="1"/>
+				</CostItems>
+			</BeMade>
+		</Building>
+	</ThingDef>
+</List></ThingDefs>

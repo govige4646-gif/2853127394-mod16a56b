@@ -1,0 +1,16 @@
+<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_BaiHuaXianQun" Parent="Item_SP_Trousers1">
+	<ThingName>百合花仙·百花仙裙</ThingName>
+	<TexPath>res/Sprs/object/object_huafukuzi01</TexPath>
+	<Desc>集万道之长于一体的强大法裙，穿着之后不论斗法修练，不论心境道行，都拥有了十分可怕的强化。</Desc>
+	<Item Lable="Trousers">
+		<Equip>
+			<NeedSex>Female</NeedSex>
+			<ModelID>8</ModelID>
+			<ToolModifier>BaiHeHuaXian_BaiHuaXianQun_1</ToolModifier>
+		</Equip> 
+	</Item>
+	</ThingDef>
+	
+</List></ThingDefs>

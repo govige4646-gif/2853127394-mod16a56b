@@ -1,0 +1,14 @@
+<ModifierDefs><List>
+
+	<Modifier Name="SP_FSZhenWu_3" Type="New">
+		<DisplayName>万灵塔</DisplayName>
+		<Desc></Desc>
+		<ClassName>Modifier_Zhenwu</ClassName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="2048"/>
+		</Properties>
+	</Modifier> 
+</List></ModifierDefs>

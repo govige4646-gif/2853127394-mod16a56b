@@ -1,0 +1,166 @@
+﻿<FeatureDefs><List>
+	<!--
+	<Feature Name="N1" Type="Normal">
+		<DisplayName>样例</DisplayName>
+		<Desc>样例</Desc>
+		<HideInUI>1</HideInUI>
+		<Mutex>互斥特性
+				<li>CrippleLeft</li>
+				<li>CrippleRight</li>
+		</Mutex>
+		<BanRelations>
+				<li>Parent</li>
+		</BanRelations>
+		<Opposition> 对立特性
+			<li>StinkAllOver</li>
+			<li>Slovenly</li>
+		</Opposition>
+		<Close>亲近特性
+			<li>Cleanliness</li>
+		</Close>
+		<MoodBranch> 心情分支
+			<li Old="BedroomExpect8" New="BedroomExpect6"/>
+		</MoodBranch>
+		<ModifierDef>
+			<BaseFive>0,0,0,0,0</BaseFive>
+			<Properties>
+				<li Name="MoveSpeed" AddV="5" AddP="0.5"/>
+				<li Name="VisionRadius" AddP="-0.5"/>
+			</Properties>
+			<Skills>
+				<li Name="Building" Level="1"/>
+				<li Name="Mining" Level="2"/>
+			</Skills>
+			<BanBodyParts>
+				<li>LeftEye</li>
+			</BanBodyParts>
+			<BanJobs>
+				<li>Clean</li>
+				<li>Build</li>
+			</BanJobs>
+			<Damages>
+				<li Part="LeftThighbone" Damage="Scar" Value="0.5"/>
+			</Damages>
+			<Moods>
+				<li>Optimistic</li>
+			</Moods>
+			<GiveFavours>
+				<li>Scar</li>
+			</GiveFavours>
+			<GetFavours>
+				<li>Scar</li>
+			</GetFavours>
+		</ModifierDef>
+	</Feature> 
+	-->
+	
+	<Feature Name="BaiHeHuaXian_WaiWuQuanNeng" Type="Backstory">
+		<DisplayName>百合花仙·外务全能</DisplayName>
+		<Desc>[NAME]对于外门事务了如指掌，用有着极强的动手能力，甚至某些时候还能边工作边和一位漂亮的女同门来一场唯美的邂逅！愿百合花为她绽放！</Desc>
+		<HideInUI>0</HideInUI>
+		<ModifierDef>
+		    <BaseFive>0,0,0,0,0</BaseFive>
+			<Skills>
+				<li Name="Medicine" Level="110"/><!-- 岐黄 -->
+				<li Name="Cooking" Level="110"/><!-- 烹饪 -->
+				<li Name="Building" Level="110"/><!-- 建筑 -->
+				<li Name="Farming" Level="110"/><!-- 农事 -->
+				<li Name="Mining" Level="110"/><!-- 采掘 -->
+				<li Name="Art" Level="110"/><!-- 巧匠 -->
+				<li Name="Manual" Level="110"/><!-- 制造 -->
+				<li Name="SocialContact" Level="110"/><!-- 社交 -->
+				
+				<li Name="Medicine" LevelOver="25"/><!-- 岐黄等级上限  -->
+				<li Name="Cooking" LevelOver="25"/><!-- 烹饪等级上限  -->
+				<li Name="Building" LevelOver="25"/><!-- 建筑等级上限  -->
+				<li Name="Farming" LevelOver="25"/><!-- 农事等级上限  -->
+				<li Name="Mining" LevelOver="25"/><!-- 采掘等级上限  -->
+				<li Name="Art" LevelOver="25"/><!-- 巧匠等级上限  -->
+				<li Name="Manual" LevelOver="25"/><!-- 制造等级上限  -->
+				<li Name="SocialContact" LevelOver="25"/><!-- 社交等级上限 -->
+			</Skills>
+			<Properties>
+				<li Name="FatigueConsumeConstant" AddV="-1"/><!--睡眠时间减少-->
+				<li Name="BaseEmotionAddV" AddV="100"/><!--心情值-->
+				<li Name="PainTolerance" AddV="10"/><!--疼痛忍受极限10-->
+				<li Name="MoveSpeed" AddP="20.48"/><!--移动速度-->
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="BaiHeHuaXian_WanDaoSuiXin" Type="Backstory">
+		<DisplayName>百合花仙·万道随心</DisplayName>
+		<Desc>[NAME]对于修炼之道拥有着极强的感悟，同境界中基本难寻敌手，有些时候甚至可以边斗法边和同门师姐妹卿卿我我！愿百合花为她绽放！</Desc>
+		<HideInUI>0</HideInUI>
+		<ModifierDef>
+		    <BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+				<li Name="Fabao" Level="30"/><!-- 法宝 30-->
+				<li Name="DouFa" Level="30"/><!-- 斗法 30-->
+				<li Name="Barrier" Level="30"/><!-- 护盾 30-->
+				<li Name="Zhen" Level="30"/><!-- 阵法 30-->
+				<li Name="FightSkill" Level="30"/><!-- 术法 30-->
+				<li Name="DanQi" Level="30"/><!-- 丹器 30-->
+				<li Name="Fight" Level="30"/><!-- 御物 30-->
+				<li Name="Qi" Level="30"/><!-- 气感 30-->
+				
+				<li Name="Fight" LevelOver="50"/><!-- 御物等级上限 -->
+				<li Name="Qi" LevelOver="50"/><!-- 气感等级上限 -->
+				<li Name="Fabao" LevelOver="50"/><!-- 法宝等级上限 -->
+				<li Name="DouFa" LevelOver="50"/><!-- 斗法等级上限 -->
+				<li Name="FightSkill" LevelOver="50"/><!-- 术法等级上限 -->
+				<li Name="DanQi" LevelOver="50"/><!-- 丹器等级上限 -->
+				<li Name="Barrier" LevelOver="50"/><!-- 护盾等级上限 -->
+				<li Name="Zhen" LevelOver="50"/><!-- 阵法等级上限 -->
+			</Skills>
+			<Properties>
+				<li Name="PotentialOfBasepracticeAddValue" AddV="20.48"/><!--潜力值-->
+				<li Name="MaxAccumulativeLingAddV" AddV="2048"/><!--炉鼎值-->
+				<li Name="NpcLingMaxValue" AddV="2048"/><!--基础灵气最大值-->
+				<li Name="MindStateBaseValue" AddV="100"/><!--心境值-->
+				<li Name="SpeedOfMindStateCoefficient" AddP="-1"/><!--心境稳定值-->
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="BaiHeHuaXian_MiBaoQinHe" Type="Backstory">
+		<DisplayName>百合花仙·秘宝亲和</DisplayName>
+		<Desc>[NAME]天生便与各种法宝拥有着强烈的共鸣能力，即便只是随意施展，也强过无数人拼尽全力，和她切磋法宝的漂亮女修最终基本都被她赢去床上切磋了！愿百合花为她绽放！</Desc>
+		<HideInUI>0</HideInUI>
+		<ModifierDef>
+		    <BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+			</Skills>
+			<Properties>
+				<li Name="NpcFight_FabaoNum" AddV="6"/><!--法宝数量6-->
+				<li Name="NpcFight_FabaoPowerAddP" AddP="2.56"/><!--法宝威力-->
+				<li Name="NpcFight_FabaoLingRecoverAddP" AddP="2.56"/><!--法宝灵气恢复速度-->
+				<li Name="NpcFight_FabaoLingRecoverK" AddV="2.56"/><!--法宝回灵倍率-->
+				<li Name="NpcFight_FabaoRepelResistanceAddV" AddV="2.56"/><!--法宝抵抗力-->
+				<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="2.56"/><!--法宝冲击力-->
+				<li Name="NpcFight_FabaoFlySpeedAddP" AddP="2.56"/><!--法宝飞行速度-->
+				<li Name="NpcFight_FabaoTurnSpeedAddP" AddP="2.56"/><!--法宝灵活度-->
+				<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="2.56"/><!--法宝拖尾长度-->
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="BaiHeHuaXian_BaiHeSaiGao" Type="Backstory"><!--标记特质，若无该特质便不会触发百合剧情-->
+		<DisplayName>百合花仙·百合赛高</DisplayName>
+		<Desc>[NAME]好像倍被冥冥之中的某个存在给盯上了，因此这一生都不会与男子产生任何的兴趣了！愿百合花为我们绽放！</Desc>
+		<HideInUI>0</HideInUI>
+		<ModifierDef>
+		    <BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+			</Skills>
+			<Properties>
+				<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="1"/><!--修炼速度提升-->
+			</Properties>
+			<GiveFavours>
+				<li>BaiHeHuaXian_QianZaiDeJiYou</li>
+			</GiveFavours>
+		</ModifierDef>
+	</Feature>
+
+	
+</List></FeatureDefs>

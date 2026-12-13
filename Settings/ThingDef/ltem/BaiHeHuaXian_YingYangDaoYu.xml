@@ -1,0 +1,103 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="BaiHeHuaXian_YingYangDaoYu" Parent="DanBase">
+	
+	<ThingName>百合花仙·阴阳道玉</ThingName>
+	<TexPath>res\Sprs\object\object_yinyangjiejing01</TexPath>	
+	<Desc>通过特殊之法，使用灵晶仿造阴阳之结晶未成二得出来的衍生物，虽没有阴阳之结晶的那种种神奇效果，却获得了更强的聚灵效果！</Desc>
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<ElementKind>None</ElementKind>
+	<Item Lable="Bone">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="3000" FriendPoint="2"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="1500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotRandom>1</NotRandom>
+		<FabaoSuffix>晶</FabaoSuffix>
+		<PhysicalLables>
+			<li>GreatThing_Attack</li>
+		</PhysicalLables>
+		<BeMade>
+			<WorkToMake>500</WorkToMake>
+				<CostItems>
+				<Item name = "Item_LingCrystal" count = "50"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Ling>
+		<AddionLing>100</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_XianWangYiZhi" Parent="DanBase">
+	<ThingName>百合花仙·仙王意志</ThingName>
+	<MaxStack>1</MaxStack>
+	<TexPath>res\Sprs\object\object_xianshishennian01</TexPath>	
+	<Desc>通过将其仙识中的神念与邪念合二为一后，意外得出了一股奇特的，拥有了实体的意志，随后通过一次又一次的研究后，发现这居然是一份来自仙王大能的意志。</Desc>
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<ElementKind>None</ElementKind>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="3000" FriendPoint="2"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="1500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<FabaoSuffix>魄,魂</FabaoSuffix>
+		<PhysicalLables>
+			<li>GreatThing_Ling</li>
+			<li>Light2</li>
+			<li>GreatThing_AttackLow</li>
+		</PhysicalLables>
+		<BeMade>
+			<WorkToMake>500</WorkToMake>
+			<CostItems>
+				<Item name = "Item_XianDaoShenNian" count = "1"/>
+				<Item name = "Item_XianDaoXieNian" count = "1"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Ling>
+		<AddionLing>50</AddionLing>
+		<AddionRadius>9</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	</ThingDef>
+	
+</List></ThingDefs>

@@ -1,0 +1,36 @@
+<ModifierDefs><List>
+	
+	<Modifier Name="BaiHeHuaXian_BaiHuaXianYi_1" Type="Normal">
+		<DisplayName>百合花仙·百花仙衣</DisplayName>	
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="45"/>
+			<li Name="FightSkill" LevelOver="3"/>
+			<li Name="AbilityLvAddV" AddV="-24"/>
+			<li Name="Fabao" LevelOver="3"/>
+			<li Name="Barrier" LevelOver="3"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="BaiHeHuaXian_BaiHuaXianQun_1" Type="Normal">
+		<DisplayName>百合花仙·百花仙裙</DisplayName>	
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<SpecialFlags>
+			<li>FLAG_ADDTIONFLY</li>
+		</SpecialFlags>
+		<Properties>
+			<li Name="MindStateBaseValue" AddV="45"/>
+			<li Name="FightSkill" LevelOver="3"/>
+			<li Name="AbilityLvAddV" AddV="-24"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.15"/>
+			<li Name="Fabao" LevelOver="3"/>
+			<li Name="Barrier" LevelOver="3"/>
+		</Properties>
+	</Modifier>
+</List></ModifierDefs>

@@ -1,0 +1,242 @@
+<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_XianDaoBenYuan_Jin" Parent="DanBase">
+		<ThingName>百合花仙·仙道本源·金</ThingName>
+		<TexPath>res\Sprs\object\object_benyuanjin01</TexPath>
+		<Desc>通过一种特殊的手法，将其天道本源与其相对应的灵根融为一体，便得到了拥有巨大聚灵效果。</Desc>	
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Drug">
+			<DevourDatas>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="1"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.5"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.25"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.1"/>
+				<li Name="Item_BodyPractice_EXJin" Count="1" Rate="0.1"/>
+			</DevourDatas> 
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_JinEssence" count = "1"/>
+					<Item name = "Item_BenYuan_Jin" count = "2"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Ling>
+			<AddionLing>150</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+		
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>Jin</Kind>
+		</Element>
+	</ThingDef>
+		
+	<ThingDef Type="Item" Name="BaiHeHuaXian_XianDaoBenYuan_Mu" Parent="DanBase">
+		<ThingName>百合花仙·仙道本源·木</ThingName>
+		<TexPath>res\Sprs\object\object_benyuanmu01</TexPath>
+		<Desc>通过一种特殊的手法，将其天道本源与其相对应的灵根融为一体，便得到了拥有巨大聚灵效果</Desc>	
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Drug">
+			<DevourDatas>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="1"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.5"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.25"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.1"/>
+				<li Name="Item_BodyPractice_EXMu" Count="1" Rate="0.1"/>
+			</DevourDatas>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_MuEssence" count = "1"/>
+					<Item name = "Item_BenYuan_Mu" count = "2"/>
+				</CostItems>
+			</BeMade>			
+		</Item>
+		<Ling>
+			<AddionLing>150</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+		
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>Mu</Kind>
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_XianDaoBenYuan_Shui" Parent="DanBase">
+		<ThingName>百合花仙·仙道本源·水</ThingName>
+		<TexPath>res\Sprs\object\object_benyuanshui01</TexPath>
+		<Desc>通过一种特殊的手法，将其天道本源与其相对应的灵根融为一体，便得到了拥有巨大聚灵效果</Desc>	
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Drug">
+			<DevourDatas>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="1"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.5"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.25"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.1"/>
+				<li Name="Item_BodyPractice_EXShui" Count="1" Rate="0.1"/>
+			</DevourDatas> 
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_ShuiEssence" count = "1"/>
+					<Item name = "Item_BenYuan_Shui" count = "2"/>
+				</CostItems>
+			</BeMade>
+		</Item>
+		<Ling>
+			<AddionLing>150</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+		
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>Shui</Kind>
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_XianDaoBenYuan_Huo" Parent="DanBase">
+		<ThingName>百合花仙·仙道本源·火</ThingName>
+		<TexPath>res\Sprs\object\object_benyuanhuo01</TexPath>
+		<Desc>通过一种特殊的手法，将其天道本源与其相对应的灵根融为一体，便得到了拥有巨大聚灵效果</Desc>	
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Drug">
+			<DevourDatas>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="1"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.5"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.25"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.1"/>
+				<li Name="Item_BodyPractice_EXHuo" Count="1" Rate="0.1"/>
+			</DevourDatas> 
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_HuoEssence" count = "1"/>
+					<Item name = "Item_BenYuan_Huo" count = "2"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Ling>
+			<AddionLing>150</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+		
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>Huo</Kind>
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_XianDaoBenYuan_Tu" Parent="DanBase">
+		<ThingName>百合花仙·仙道本源·土</ThingName>
+		<TexPath>res\Sprs\object\object_benyuantu01</TexPath>
+		<Desc>通过一种特殊的手法，将其天道本源与其相对应的灵根融为一体，便得到了拥有巨大聚灵效果</Desc>	
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Drug">
+			<DevourDatas>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="1"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.5"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.25"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.1"/>
+				<li Name="Item_BodyPractice_EXTu" Count="1" Rate="0.1"/>
+			</DevourDatas> 
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_TuEssence" count = "1"/>
+					<Item name = "Item_BenYuan_Tu" count = "2"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Ling>
+			<AddionLing>150</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+		
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>Tu</Kind>
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_XianDaoBenYuan_None" Parent="DrugBase">
+		<ThingName>百合花仙·仙道本源·无</ThingName>
+		<MaxStack>1</MaxStack>
+		<TexPath>res\Sprs\object\object_benyuanwu01</TexPath>
+		<Desc>通过一种特殊的手法，将其天道本源与其天道神丹，便得到了拥有巨大聚灵效果。</Desc>	
+		<MaxHitPoints>1000</MaxHitPoints>
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>None</ElementKind>
+		<Flammability>
+			<Flammability>-10</Flammability>
+			<FlameSpawnThingDef>0</FlameSpawnThingDef>
+			<FlameSpawnChance>0</FlameSpawnChance>
+		</Flammability>
+		<Item Lable="Drug">
+			<DevourDatas>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="1"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.5"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.25"/>
+				<li Name="Item_BodyPractice_WuXing" Count="1" Rate="0.1"/>
+				<li Name="Item_BodyPractice_TaiXu" Count="1" Rate="0.01"/>
+			</DevourDatas> 
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_TuEssence" count = "1"/>
+					<Item name = "Item_Dan_TreeEXP" count = "1"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Ling>
+			<AddionLing>150</AddionLing>
+			<AddionRadius>3</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+		
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>         
+			<Radius>1</Radius>
+			<Failing>1</Failing>
+			<FailRadius>1</FailRadius>
+		</Element>
+	</ThingDef>
+	
+</List></ThingDefs>

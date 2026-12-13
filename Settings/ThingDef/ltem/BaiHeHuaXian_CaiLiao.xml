@@ -1,0 +1,468 @@
+﻿<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_LieYangHongJin" Parent="MetalBlockBase">
+	<ThingName>百合花仙·烈阳红金</ThingName>
+	<TexPath>res\Sprs\object\object_huojingingot</TexPath>
+	<Desc>大量火铜矿以妖灵血熔炼成金属锭，每一块都需要消耗大量时间冶炼制作。</Desc>
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<ElementKind>Huo</ElementKind>
+	<Item>
+		<Prices>
+			<TalkType>5</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="1000"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="1500" />
+				<SalePrice Value="1" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="100" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard1</li>
+			<li>Smooth1</li>
+		</PhysicalLables>
+		
+		<BeMaterial>
+			<NamePrefix>烈阳</NamePrefix>
+			<CostMultiplier>1</CostMultiplier>
+			<StuffTexPath>res/mattex/mtl_copper</StuffTexPath>
+			<StuffColorWeight>-1.35</StuffColorWeight>
+			
+			<RateWhenBeMain>12</RateWhenBeMain>
+			<WorkSpeedCoefficientWhenBeMain>1.6</WorkSpeedCoefficientWhenBeMain>
+			<AttackSpeedWhenBeMain>0.15</AttackSpeedWhenBeMain>
+			
+			<ColorWhenBeMain>A33428FF</ColorWhenBeMain>
+			
+			<MaxHitPointsPerNum>70</MaxHitPointsPerNum>
+			<LingNumberRate>0.3</LingNumberRate>
+			
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>9</ElementPowerWhenBeMain>
+			<PracticeEffectivenessWhenBeMain>0.7</PracticeEffectivenessWhenBeMain>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>120</WorkToMake>
+			<CostItems>
+				<Item name = "Item_CopperRock" count = "10"/>
+			</CostItems>
+		</BeMade> 
+	</Item>	
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>0</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Huo</Kind>
+		<Value>12</Value>         
+		<Radius>4</Radius>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<Heat>
+		<Value>30</Value>
+		<Radius>3</Radius>
+		<RoomValue>60</RoomValue>
+		<Failing>0.4</Failing>
+		<FailRadius>1</FailRadius>
+	</Heat>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_ShuangXueLanJin" Parent="MetalBlockBase">
+	<ThingName>百合花仙·霜雪蓝金</ThingName>
+	<TexPath>res\Sprs\object\object_hanjingingot</TexPath>
+	<Desc>大量寒晶矿以妖灵血熔炼成金属锭，每一块都需要消耗大量时间冶炼制作。</Desc>	
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<ElementKind>Shui</ElementKind>
+	<Item>
+		<Prices>
+			<TalkType>5</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="1000"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="1500" />
+				<SalePrice Value="1" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="100" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<BeMaterial>
+			<NamePrefix>霜雪</NamePrefix>
+			<CostMultiplier>1</CostMultiplier>
+			<StuffColorWeight>0</StuffColorWeight>
+			
+			<RateWhenBeMain>12</RateWhenBeMain>
+			<WorkSpeedCoefficientWhenBeMain>1.6</WorkSpeedCoefficientWhenBeMain>
+			<AttackSpeedWhenBeMain>0.3</AttackSpeedWhenBeMain>
+			
+			<ColorWhenBeMain>92CBDAFF</ColorWhenBeMain>
+			
+			<MaxHitPointsPerNum>90</MaxHitPointsPerNum>
+			<LingNumberRate>0.6</LingNumberRate>
+			
+			<FlammabilityWhenBeMain>-0.2</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>9</ElementPowerWhenBeMain>
+			<PracticeEffectivenessWhenBeMain>0.7</PracticeEffectivenessWhenBeMain>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>120</WorkToMake>
+			<CostItems>
+				<Item name = "Item_SilverRock" count = "10"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>0</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Shui</Kind>
+		<Value>12</Value>         
+		<Radius>4</Radius>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<Heat>
+		<Value>-30</Value>
+		<Radius>3</Radius>
+		<RoomValue>-60</RoomValue>
+		<Failing>0.4</Failing>
+		<FailRadius>1</FailRadius>
+	</Heat>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_XingChenZiJin" Parent="MetalBlockBase">
+	<ThingName>百合花仙·星辰紫金</ThingName>
+	<TexPath>res\Sprs\object\object_stariron</TexPath>	
+	<Desc>星髓熔炼的金属锭，可以用来进行进一步的制作。</Desc>
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<ElementKind>Jin</ElementKind>
+	<Item>
+		<Prices>
+			<TalkType>5</TalkType>
+			<BaseCount>5</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="150"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="200" />
+				<SalePrice Value="1" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="100" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotRandom>2</NotRandom>
+		<PhysicalLables>
+			<li>Heavy2</li>
+			<li>Hard2</li>
+			<li>HighDensity2</li>
+		</PhysicalLables>
+		
+		<BeMaterial>
+			<NamePrefix>星辰</NamePrefix>
+			<CostMultiplier>1</CostMultiplier>
+			<StuffTexPath>res/mattex/mtl_xingsui</StuffTexPath>
+			<StuffColorWeight>-1.35</StuffColorWeight>
+			
+			<RateWhenBeMain>12</RateWhenBeMain>
+			<WorkSpeedCoefficientWhenBeMain>3</WorkSpeedCoefficientWhenBeMain>
+			<AttackSpeedWhenBeMain>0</AttackSpeedWhenBeMain>
+
+			
+			<ColorWhenBeMain>7A68A7FF</ColorWhenBeMain>
+			
+			<MaxHitPointsPerNum>200</MaxHitPointsPerNum>
+			<LingNumberRate>0.8</LingNumberRate>
+			
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<PracticeEffectivenessWhenBeMain>1</PracticeEffectivenessWhenBeMain>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>120</WorkToMake>
+			<CostItems>
+				<Item name = "Item_StarEssence" count = "1"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>0</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Jin</Kind>
+		<Value>12</Value>         
+		<Radius>4</Radius>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_JianMuShenLiao" Parent="WoodBlockBase">
+	<ThingName>百合花仙·建木神料</ThingName>
+	<TexPath>res\Sprs\object\object_WoodBlock02</TexPath>
+	<Desc>梧桐木制成的木料，可以更有效地用于制作。</Desc>
+	<Beauty>100</Beauty>
+	<Rate>12</Rate>
+	<Item>
+		<Prices>
+			<TalkType>5</TalkType>
+			<BaseCount>5</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="150"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="200" />
+				<SalePrice Value="1" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="100" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<PhysicalLables>
+			<li>Smooth2</li>
+			<li>Hard2</li>
+		</PhysicalLables>
+		<FuelMultiplier>3</FuelMultiplier>
+		<BeMade>
+			<WorkToMake>120</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_ParasolWood" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>建木</NamePrefix>
+			<StuffTexPath>res/mattex/mtl_wood2</StuffTexPath>
+			<RateWhenBeMain>12</RateWhenBeMain>
+			<WorkSpeedCoefficientWhenBeMain>3</WorkSpeedCoefficientWhenBeMain>
+			
+			<MaxHitPointsPerNum>80</MaxHitPointsPerNum>
+			<BurningPointWhenBeMain>500</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>8</ElementPowerWhenBeMain>
+			<PracticeEffectivenessWhenBeMain>0.8</PracticeEffectivenessWhenBeMain>
+			
+			<WorktoMakeRate>1.4</WorktoMakeRate>
+			<WorktoBuildRate>1.4</WorktoBuildRate>
+			
+			<ColorWhenBeMain>AE693CFF</ColorWhenBeMain>
+		</BeMaterial>
+	</Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>0</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Mu</Kind>
+		<Value>12</Value>         
+		<Radius>4</Radius>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+</ThingDef>
+
+	<ThingDef Type="Item" Name="BaiHeHuaXian_BuTianShenShi" Parent="RockBlockBase">
+	<ThingName>百合花仙·补天神石</ThingName>
+	<TexPath>res\Sprs\object\object_tianzhuzhuan</TexPath>	
+	<Desc>天柱石切割成的砖块，可以更有效的用来进行制作。</Desc>
+	<!--<Color>25CDF9E6</Color>-->
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<Item>
+		<Prices>
+			<TalkType>5</TalkType>
+			<BaseCount>5</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="150"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="200" />
+				<SalePrice Value="1" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="100" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+		<BeMaterial>
+			<NamePrefix>补天</NamePrefix>
+			<StuffTexPath>res/mattex/mtl_xianzhu</StuffTexPath>
+			
+			<MaxHitPointsPerNum>120</MaxHitPointsPerNum>
+			<RateWhenBeMain>12</RateWhenBeMain>
+			<WorkSpeedCoefficientWhenBeMain>2.5</WorkSpeedCoefficientWhenBeMain>
+			
+			<ColorWhenBeMain>CABD8FFF</ColorWhenBeMain>
+			
+			<CostMultiplier>1</CostMultiplier>
+			<PracticeEffectivenessWhenBeMain>1.2</PracticeEffectivenessWhenBeMain>
+			
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>11</ElementPowerWhenBeMain>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>120</WorkToMake>
+			<CostItems>
+				<Item name = "Item_SkyStone" count = "1"/>
+			</CostItems>
+		</BeMade> 
+    </Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>0</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Tu</Kind>
+		<Value>12</Value>         
+		<Radius>4</Radius>
+		<Failing>0.8</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_DaoTianShenJing" Parent="RockBlockBase">
+	<ThingName>百合花仙·道天神晶</ThingName>
+	<TexPath>res\Sprs\object\object_brick04</TexPath>	
+	<Desc>灵晶切割成的砖块，可以更有效的用来进行制作。</Desc>
+	<!--<Color>5F6D7BFF</Color>-->
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<NoElementKind>1</NoElementKind>
+	<ElementKind>None</ElementKind>
+	<Item>
+		<Prices>
+			<TalkType>5</TalkType>
+			<BaseCount>15</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="100"/>
+				<SalePrice Value="1" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="200" />
+				<SalePrice Value="1" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="100" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard2</li>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+		<BeMaterial>
+			<NamePrefix>神晶</NamePrefix>
+			<StuffTexPath>res/mattex/mtl_marble</StuffTexPath>
+			<StuffColorWeight>-1.35</StuffColorWeight>
+			
+			<RateWhenBeMain>12</RateWhenBeMain>
+			<WorkSpeedCoefficientWhenBeMain>1.8</WorkSpeedCoefficientWhenBeMain>
+			
+			<ColorWhenBeMain>619FA1FF</ColorWhenBeMain>
+			
+			<CostMultiplier>2</CostMultiplier>
+			
+			<MaxHitPointsPerNum>70</MaxHitPointsPerNum>
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>0</ElementPowerWhenBeMain>
+			<PracticeEffectivenessWhenBeMain>1</PracticeEffectivenessWhenBeMain>
+			
+			<WorktoMakeRate>1.6</WorktoMakeRate>
+			<WorktoBuildRate>1.6</WorktoBuildRate>
+		</BeMaterial>
+		<BeMade>
+			<WorkToMake>120</WorkToMake>
+			<CostItems>
+				<Item name = "Item_LingCrystal" count = "1"/>
+			</CostItems>
+		</BeMade> 
+    </Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>0</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>None</Kind>
+		<Value>0</Value>         
+		<Radius>1</Radius>
+		<Failing>0</Failing>
+		<FailRadius>0</FailRadius>
+	</Element>
+	
+	<Light>
+		<Value>70</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>4</Radius>
+		<Color>0082ACFF</Color>
+	</Light>
+	</ThingDef>
+	
+</List></ThingDefs>

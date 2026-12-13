@@ -1,0 +1,440 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="BaiHeHuaXian_JinZhiLingGen" Parent="DanBase">
+	
+	<ThingName>百合花仙·金之灵根</ThingName>
+	<TexPath>res\Sprs\object\object_langyaguo01</TexPath>	
+	<Desc>由百合花仙以一种特殊之法所培育出来的琅琊果，拥有着更加强大的聚灵能力。</Desc>
+	<TonglingHair>hairlangyaguo</TonglingHair>
+	<MaxStack>1</MaxStack>
+	<MaxHitPoints>500</MaxHitPoints>
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<ElementKind>Jin</ElementKind>
+	<Tags>
+		<Tag Name = "ESSENCE" Level="1"/>
+	</Tags>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="3000" FriendPoint="2"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>珠,丸,球</FabaoSuffix>
+		<PhysicalLables>
+			<li>GreatThing_Attack</li>
+			<li>Hard2</li>
+		</PhysicalLables>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_JinEssence" count = "5"/>
+				</CostItems>
+			</BeMade> 
+		<Elixir>
+			<Ling>5000000</Ling>
+		</Elixir>
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<LingNumberRate>0.45</LingNumberRate>
+		</BeMaterial>	
+	</Item>
+	<Ling>
+		<AddionLing>225</AddionLing>
+		<AddionRadius>2</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Jin</Kind>
+		<Value>12</Value>         
+		<Radius>5</Radius>
+		<Failing>0.9</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	</ThingDef>
+	
+		
+	<ThingDef Type="Item" Name="BaiHeHuaXian_MuZhiLingGen" Parent="DanBase">
+	
+	<ThingName>百合花仙·木之灵根</ThingName>
+	<TexPath>res\Sprs\object\object_mukuteng01</TexPath>	
+	<TonglingHair>hairmukuteng</TonglingHair>
+	<Desc>由百合花仙以一种特殊之法所培育出来的木枯藤，拥有着更加强大的聚灵能力。</Desc>
+	<MaxStack>1</MaxStack>
+	<MaxHitPoints>500</MaxHitPoints>
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<ElementKind>Mu</ElementKind>
+	<Tags>
+		<Tag Name = "ESSENCE" Level="1"/>
+	</Tags>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="3000" FriendPoint="2"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>藤,锁,链,绳,索</FabaoSuffix>
+		<PhysicalLables>
+			<li>GreatThing_Ling</li>
+			<li>Soft2</li>
+		</PhysicalLables>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_MuEssence" count = "5"/>
+				</CostItems>
+			</BeMade> 
+		<Elixir>
+			<Ling>5000000</Ling>
+		</Elixir>
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<LingNumberRate>0.45</LingNumberRate>
+		</BeMaterial> 	
+	</Item>
+	<Ling>
+		<AddionLing>225</AddionLing>
+		<AddionRadius>2</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Mu</Kind>
+		<Value>12</Value>         
+		<Radius>5</Radius>
+		<Failing>0.9</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	</ThingDef>
+	
+		
+	<ThingDef Type="Item" Name="BaiHeHuaXian_ShuiZhiLingGen" Parent="DanBase">
+	<ThingName>百合花仙·水之灵根</ThingName>
+	<TonglingHair>hairwucailian</TonglingHair>
+	<Tags>
+		<Tag Name = "ESSENCE" Level="1"/>
+	</Tags>
+	<TexPath>res\Sprs\object\object_wucailian01</TexPath>	
+	<Frags>		
+		<li Frag="Lake" />
+	</Frags>
+	<Desc>由百合花仙以一种特殊之法所培育出来的五色金莲，拥有着更加强大的聚灵能力。</Desc>
+	<MaxStack>1</MaxStack>
+	<MaxHitPoints>500</MaxHitPoints>
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<ElementKind>Shui</ElementKind>
+	<Item Lable="Drug">
+		<Prices>
+			<TalkType>1</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="3000" FriendPoint="2"/>
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="5000" />
+				<SalePrice Value="1500" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="500" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>莲,台,印,罩,界</FabaoSuffix>
+		<PhysicalLables>
+			<li>GreatThing_Ling</li>
+		</PhysicalLables>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_ShuiEssence" count = "5"/>
+				</CostItems>
+			</BeMade> 
+		<Elixir>
+			<Ling>5000000</Ling>
+		</Elixir>
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+			<LingNumberRate>0.45</LingNumberRate>
+		</BeMaterial>	
+	</Item>
+	<Ling>
+		<AddionLing>225</AddionLing>
+		<AddionRadius>2</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Shui</Kind>
+		<Value>12</Value>         
+		<Radius>5</Radius>
+		<Failing>0.9</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	</ThingDef>
+	
+		
+	<ThingDef Type="Item" Name="BaiHeHuaXian_HuoZhiLingGen" Parent="DanBase">
+		<Tags>
+			<Tag Name = "ESSENCE" Level="1"/>
+		</Tags>
+		<ThingName>百合花仙·火之灵根</ThingName>
+		<TonglingHair>hairzhuguo</TonglingHair>
+		<TexPath>res\Sprs\object\object_zhuguo01</TexPath>
+		<Frags>		
+			<li Frag="Sun" />
+		</Frags>	
+
+		<Desc>由百合花仙以一种特殊之法所培育出来的朱果，拥有着更加强大的聚灵能力。</Desc>
+		<MaxStack>1</MaxStack>
+		<MaxHitPoints>500</MaxHitPoints>
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Drug">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="3000" FriendPoint="2"/>
+					<SalePrice Value="1500" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="5000" />
+					<SalePrice Value="1500" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<NotFengshuiItem>0</NotFengshuiItem>
+			<FabaoSuffix>珠,丸,球</FabaoSuffix>
+			<PhysicalLables>
+				<li>GreatThing_Attack</li>
+			</PhysicalLables>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_HuoEssence" count = "5"/>
+				</CostItems>
+			</BeMade> 
+			<Elixir>
+				<Ling>5000000</Ling>
+			</Elixir>
+			<BeMaterial>
+				<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+				<BeautyWhenBeMain>8</BeautyWhenBeMain>
+				<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+				<LingNumberRate>0.45</LingNumberRate>
+			</BeMaterial>	
+			
+		</Item>
+		<Ling>
+			<AddionLing>225</AddionLing>
+			<AddionRadius>2</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+		
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>Huo</Kind>
+			<Value>12</Value>         
+			<Radius>5</Radius>
+			<Failing>0.9</Failing>
+			<FailRadius>1</FailRadius>
+		</Element>
+		<Heat>
+			<Value>30</Value>
+			<Radius>5</Radius>
+			<RoomValue>900</RoomValue>
+			<Failing>0.6</Failing>
+			<FailRadius>1</FailRadius>
+		</Heat>
+	</ThingDef>
+	
+		
+	<ThingDef Type="Item" Name="BaiHeHuaXian_TuZhiLingGen" Parent="DanBase">
+
+		<ThingName>百合花仙·土之灵根</ThingName>
+		<TexPath>res\Sprs\object\object_huangjing01</TexPath>	
+		<TonglingHair>hairhuangjing</TonglingHair>
+		<Desc>由百合花仙以一种特殊之法所培育出来的赭黄精，拥有着更加强大的聚灵能力。</Desc>
+		<MaxStack>1</MaxStack>
+		<Frags>	
+			<li Frag="Earth" />
+		</Frags>	
+
+		<MaxHitPoints>500</MaxHitPoints>
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<ElementKind>Tu</ElementKind>
+		<Tags>
+			<Tag Name = "ESSENCE" Level="1"/>
+		</Tags>
+		<Item Lable="Drug">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="3000" FriendPoint="2"/>
+					<SalePrice Value="1500" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="5000" />
+					<SalePrice Value="1500" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<NotFengshuiItem>0</NotFengshuiItem>
+			<FabaoSuffix>偶,傀,根,印</FabaoSuffix>
+			<PhysicalLables>
+				<li>GreatThing_Knock</li>
+			</PhysicalLables>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_TuEssence" count = "5"/>
+				</CostItems>
+			</BeMade> 
+			<Elixir>
+				<Ling>5000000</Ling>
+			</Elixir>
+			<BeMaterial>
+				<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+				<BeautyWhenBeMain>8</BeautyWhenBeMain>
+				<ElementPowerWhenBeMain>12</ElementPowerWhenBeMain>
+				<LingNumberRate>0.45</LingNumberRate>
+			</BeMaterial>
+		</Item>
+		<Ling>
+			<AddionLing>225</AddionLing>
+			<AddionRadius>2</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+		
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>Tu</Kind>
+			<Value>12</Value>         
+			<Radius>5</Radius>
+			<Failing>0.9</Failing>
+			<FailRadius>1</FailRadius>
+		</Element>
+	</ThingDef>
+	
+		<ThingDef Type="Item" Name="BaiHeHuaXian_DaDaoTianDan" Parent="DanBase">
+		<ThingName>百合花仙·大道天丹</ThingName>
+		<TexPath>res\Sprs\object\object_DAdanyao01</TexPath>
+		<Desc>传说之中，百合花仙通过将一枚天道神丹与五种不同属性的天地灵根再一次的炼制，从而得到了此物，被其命名为大道天丹，吞服后可获得百万参悟（天道十五万），同时具有无比强大的无属性聚灵效果。</Desc>	
+		<Rate>12</Rate>
+		<Beauty>100</Beauty>
+		<NoElementKind>1</NoElementKind>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<Prices>
+				<TalkType>1</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="3000" FriendPoint="2"/>
+					<SalePrice Value="1500" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="5000" />
+					<SalePrice Value="1500" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="1500" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+			<PhysicalLables>
+				<li>LowDensity1</li>
+				<li>Light1</li>
+			</PhysicalLables>
+			<Elixir>
+				<TreeExp>1000000</TreeExp>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_Dan_TreeEXP" count = "1"/>
+					<Item name = "Item_JinEssence" count = "1"/>
+					<Item name = "Item_MuEssence" count = "1"/>
+					<Item name = "Item_ShuiEssence" count = "1"/>
+					<Item name = "Item_HuoEssence" count = "1"/>
+					<Item name = "Item_TuEssence" count = "1"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Ling>
+			<AddionLing>225</AddionLing>
+			<AddionRadius>2</AddionRadius>
+			<AddionFailing>1</AddionFailing>
+			<AddionFailRadius>1</AddionFailRadius>
+		
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>0</Accommodate>
+		</Ling>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+</List></ThingDefs>

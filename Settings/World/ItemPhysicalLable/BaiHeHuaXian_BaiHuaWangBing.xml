@@ -1,0 +1,31 @@
+<PhysicalLables><List>
+	
+	<Lable Name="BaiHuaWangBing"> <!--百花王兵-->
+		<Effects>
+			<li Kind="MaxLing" Addp="-0.975"/><!--法宝灵气上限-->
+			<li Kind="LingRecover" Addp="2.56"/><!--回灵速度-->
+			<li Kind="FlySpeed" Addp="2.56"/><!--飞行速度-->
+			<li Kind="RotSpeed" Addp="2.56"/><!--转弯速度-->
+			<li Kind="AttackPower" Addp="2.56"/><!--法宝威力-->
+			<li Kind="KnockBackResistance" Addp="2.56"/><!--击退抵抗-->
+			<li Kind="KnockBackAddition" Addp="2.56"/><!--击退强度-->
+			<li Kind="Scale" Addp="2.56"/><!--体积-->
+			<li Kind="TailLenght" Addp="2.56"/><!--拖尾长度-->
+		</Effects>
+	</Lable>
+	
+	<Lable Name="xianwangbing"> <!--仙王兵-->
+		<Effects>
+			<li Kind="MaxLing" Addp="-0.95"/>
+			<li Kind="LingRecover" Addp="2.56"/><!--回灵速度-->
+			<li Kind="FlySpeed" Addp="2.56"/><!--飞行速度-->
+			<li Kind="RotSpeed" Addp="2.56"/><!--转弯速度-->
+			<li Kind="AttackPower" Addp="2.56"/><!--法宝威力-->
+			<li Kind="KnockBackResistance" Addp="2.56"/><!--击退抵抗-->
+			<li Kind="KnockBackAddition" Addp="2.56"/><!--击退强度-->
+			<li Kind="Scale" Addp="2.56"/><!--体积-->
+			<li Kind="TailLenght" Addp="2.56"/><!--拖尾长度-->
+		</Effects>
+	</Lable>
+	
+</List></PhysicalLables> 

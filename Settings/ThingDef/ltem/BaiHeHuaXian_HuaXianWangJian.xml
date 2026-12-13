@@ -1,0 +1,23 @@
+<ThingDefs><List>
+	
+	<ThingDef Type="Item"  Name="BaiHeHuaXian_HuaXianWangJian" Parent="Item_WeaponSword">
+	<ThingName>花仙王剑</ThingName>
+	<Desc>曾经花之仙王的配剑，拥有着呼唤花之仙界的伟力。</Desc>
+	<Rate>12</Rate>
+	<HideInOtherWorld>1</HideInOtherWorld>
+	<BindWeather>BaiHeHuaXian_HuaZhiXianWangJieJiangLing</BindWeather>
+	<Item>
+		<NotFengshuiItem>1</NotFengshuiItem>
+		<NotRandom>1</NotRandom>
+		<Equip>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="0.3"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="0.3"/>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.3"/>
+			</AtkDamage>
+			<ModPath>Mod/Prop/Weapon/weapon_jian1</ModPath>
+		</Equip>
+	</Item>
+	</ThingDef>
+
+</List></ThingDefs>

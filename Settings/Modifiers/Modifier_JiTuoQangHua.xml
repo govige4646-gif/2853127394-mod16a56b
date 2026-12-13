@@ -1,0 +1,87 @@
+<ModifierDefs><List>
+	<Modifier Name="Modifier_Item_Yao_WolfAtk" Type="Normal">
+		<DisplayName>妖狼的尖牙</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" BAddP="0.3"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Modifier_Item_Yao_TurtleKe" Type="Normal">
+		<DisplayName>巨龟的坚壳</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRate" AddV="0.9"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Modifier_Item_BossFeng_TouYu" Type="Normal">
+		<DisplayName>凤头羽</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="FightSkill" LevelOver="9"/>
+		</Skills>
+	</Modifier> 
+	
+	<Modifier Name="Modifier_Item_BossLong_Jiao" Type="Normal">
+		<DisplayName>龙天角</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Fabao" LevelOver="9"/>
+		</Skills>
+	</Modifier> 
+	
+	<Modifier Name="Modifier_Item_BossZhuLong_TianLin" Type="Normal">
+		<DisplayName>烛龙天鳞</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Skills>
+			<li Name="Barrier" LevelOver="9"/>
+		</Skills>
+	</Modifier> 
+	
+	<Modifier Name="Modifier_Item_BossZhuLong_LongYu" Type="Normal">
+		<DisplayName>混沌龙玉</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="0.15"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="0.15"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="0.15"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.15"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="0.15"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Modifier_Item_TaiYiMiDian" Type="Normal">
+		<DisplayName>太一秘册携带效果</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRate" AddV="1.5"/>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="0.3"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="0.3"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="0.3"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.3"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="0.3"/>
+		</Properties>
+	</Modifier> 
+</List></ModifierDefs>

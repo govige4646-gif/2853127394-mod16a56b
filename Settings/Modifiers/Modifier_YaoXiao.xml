@@ -1,0 +1,59 @@
+<ModifierDefs><List>
+	<Modifier Name="Dan_IncreaseLife8" Type="Normal">
+		<DisplayName>紫芝</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="MaxAge" AddV="10"/>
+			<li Name="NpcLingMaxValue" AddV="200"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Modifier_Item_SanHuaHuangJing" Type="Normal">
+		<DisplayName>三花黄精</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="1000"/>
+		</Properties>
+	</Modifier> 
+	
+	<Modifier Name="Modifier_Item_EarthEssence1" Type="Normal">
+		<DisplayName>邪脉血泉</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddP="0.3"/>
+			<li Name="MindStateBaseValue" AddV="-2"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="Modifier_Item_RedGinseng1" Type="Normal">
+		<DisplayName>赤参（子）</DisplayName>
+		<Desc>提高灵气最大值</Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" AddV="100"/>
+		</Properties>
+	</Modifier> 
+
+	<Modifier Name="Dan_LingYuanZhong" Type="Normal">
+		<DisplayName>灵源种（服用）</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddV="3000"/>
+		</Properties>
+	</Modifier> 
+
+</List></ModifierDefs>

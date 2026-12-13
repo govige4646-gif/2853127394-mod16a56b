@@ -1,0 +1,92 @@
+﻿<Experiences><List>
+	<Experience Name="BaiHeHuaXian_XianGongCiBao">
+		<DisplayName>花仙宫之赠</DisplayName>
+		<Desc>你来自于百合花仙宫,再离开之际，你的师门赠送给了你许许多多的物品，什么无上大法啊，什么建筑材料啊，可谓是应有尽有。</Desc>
+		<Point>5</Point>
+		<NpcSlot>3</NpcSlot>
+		<Gongs>
+			<li>Gong_8_Jin</li><!--北斗洞心劫法-->
+			<li>Gong_9_Mu</li><!--长生六道轮回经-->
+			<li>Gong_1_Shui</li><!--太和十六洞天-->
+			<li>Gong_10_Huo</li><!--三阳三昧丙丁炼火诀-->
+			<li>Gong_11_Tu</li><!--葵花炼神大法-->
+			<li>Gong_13_None</li><!--玄天真武两仪妙道-->
+			<li>Gong_12_None</li><!--太元五符云箓-->
+			<li>Gong_2_Mu</li><!--己寅九冲多宝真解-->
+			<li>Gong_3_Jin</li><!--七杀剑诀-->
+			<li>Gong_4_None</li><!--玉清仙法-->
+			<li>Gong_5_Tu</li><!--偷天诀-->
+			<li>Gong_6_Huo</li><!--九转金丹直指-->
+			<li>Gong_7_Huo</li><!--太上忘情道-->
+		</Gongs>
+		<Items>
+			<li Name= "Item_WuHuangDan" Count="5"/><!--无黄蛋-->
+			<li Name= "Item_Dan_SanHuaHuangJing" Count="5"/><!--三花黄金丸-->
+			
+			<li Name= "BaiHeHuaXian_LieYangHongJin" Count="1000"/><!--百合花仙·烈阳红金-->
+			<li Name= "BaiHeHuaXian_ShuangXueLanJin" Count="1000"/><!--百合花仙·霜雪蓝金-->
+			<li Name= "BaiHeHuaXian_XingChenZiJin" Count="1000"/><!--百合花仙·星辰紫金-->
+			<li Name= "BaiHeHuaXian_JianMuShenLiao" Count="1000"/><!--百合花仙·建木神料-->
+			<li Name= "BaiHeHuaXian_BuTianShenShi" Count="1000"/><!--百合花仙·补天神石-->
+			<li Name= "BaiHeHuaXian_DaoTianShenJing" Count="1000"/><!--百合花仙·道天神晶-->
+			
+			<li Name= "BaiHeHuaXian_XingChenJiaoLiao" Count="1000"/><!--百合花仙·星辰角料-->
+			<li Name= "BaiHeHuaXian_JianMutover" Count="1000"/><!--百合花仙·建木角料-->
+			<li Name= "BaiHeHuaXian_ShuangHuaJiaoLiao" Count="1000"/><!--百合花仙·霜雪角料-->
+			<li Name= "BaiHeHuaXian_LieYnangJiaoLiao" Count="1000"/><!--百合花仙·烈阳角料-->
+			<li Name= "BaiHeHuaXian_BuTianJiaoLiao" Count="1000"/><!--百合花仙·补天角料-->
+			<li Name= "BaiHeHuaXian_ShengJingJiaoLiao" Count="1000"/><!--百合花仙·神晶角料-->
+			
+			<li Name= "Item_DeepBlueCloth" Count="1000"/><!--靛蓝布-->
+			<li Name= "Item_PurpleCloth" Count="1000"/><!--紫布-->
+			<li Name= "Item_YellowCloth" Count="1000"/><!--黄布-->
+			<li Name= "Item_BlueCloth" Count="1000"/><!--蓝布-->
+			<li Name= "Item_RedCloth" Count="1000"/><!--红布-->
+			<li Name= "Item_WhiteCloth" Count="1000"/><!--白布-->
+			<li Name= "Item_BlackCloth" Count="1000"/><!--黑布-->
+			
+			<li Name= "Item_Wheat" Count="1000"/><!--面粉-->
+			<li Name= "Item_Jerky" Count="1000"/><!--肉干-->
+			<li Name= "Item_Cake" Count="1000"/><!--饼-->
+			<li Name= "Item_HomeFood" Count="500"/><!--家常菜-->
+			<li Name= "Item_DeliciousFood" Count="300"/><!--佳肴-->
+			<li Name= "Item_DelicacyFood" Count="100"/><!--珍馐-->
+			
+			<li Name= "Item_Wonder_BaBaoGongDe" Count="1"/><!--八宝功德之心-->
+			<li Name= "Item_Wonder_WanDaoZunFaZuo" Count="1"/><!--万道尊法之心-->
+			<li Name= "Item_Wonder_QiQingQingTongShu" Count="1"/><!--七情之心-->
+			<li Name= "Item_Wonder_ZhouTianXingDouPan" Count="1"/><!--周天星斗之心-->
+			<li Name= "Item_Wonder_WuLongXuanJinTa" Count="1"/><!--玄阳之心-->
+			<li Name= "Item_Wonder_ShuShanJianChi" Count="1"/><!--剑之心-->
+			<li Name= "Item_Wonder_LingYuFeng" Count="1"/><!--灵玉之心-->
+			<li Name= "Item_Wonder_WanGuXieFaTan" Count="1"/><!--万骨之心-->
+			<li Name= "Item_Wonder_XuanCiTianKeng" Count="1"/><!--玄磁之心-->
+			<li Name= "Item_Wonder_QiShaShenBei" Count="1"/><!--七杀之心-->
+			<li Name= "Item_Wonder_XuanYinShengQuan" Count="1"/><!--玄阴之心-->
+			<li Name= "Item_Wonder_YaoZuYiHai" Count="1"/><!--妖祖遗骸-->
+			<li Name= "Item_Wonder_QianKunLingJing" Count="1"/><!--乾坤灵晶-->
+			
+			<li Name= "Item_JinEssence" Count="1"/><!--琅琊果-->
+			<li Name= "Item_MuEssence" Count="1"/><!--木枯藤-->
+			<li Name= "Item_ShuiEssence" Count="1"/><!--五色金莲-->
+			<li Name= "Item_HuoEssence" Count="1"/><!--朱果-->
+			<li Name= "Item_TuEssence" Count="1"/><!--赭黄精-->
+			
+			<li Name= "Item_Yingbi3" Count="2"/><!--祈福硬币·服装-->
+			
+			<li Name= "Item_ChunYangWuJiGong" Count="1"/><!--纯阳无极功-->
+			
+			<li Name= "BaiHeHuaXian_YinYangHeHuanGu" Count="6"/><!--花仙王剑-->
+			<li Name= "BaiHeHuaXian_HuaXianWangJian" Count="1"/><!--花仙王剑-->
+		</Items>	
+		<Esoterics>
+			<li>BaiHeHuaXian_HuaXianFuZhuan</li>
+			<li>BaiHeHuaXian_HuaXianFuZhuan</li>
+			<li>BaiHeHuaXian_HuaXianFuZhuan</li>
+			<li>BaiHeHuaXian_HuaXianFuZhuan</li>
+			<li>BaiHeHuaXian_HuaXianFuZhuan</li>
+			<li>BaiHeHuaXian_HuaXianFuZhuan</li>
+		</Esoterics>
+	</Experience>
+	
+</List></Experiences>

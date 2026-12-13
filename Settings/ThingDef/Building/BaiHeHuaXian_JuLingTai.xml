@@ -1,0 +1,440 @@
+﻿<ThingDefs><List>
+
+	<ThingDef Type="Building" Name="BaiHeHuaXian_JuLingTai_Jin" Parent="OrnamentBase">
+	<TexPath>res\Sprs\buildingnew\building_zhiwutai01</TexPath>
+	<TexScale>0.75</TexScale>
+	<NoElementKind>1</NoElementKind>
+	<ThingName>百合花仙·聚灵台·金</ThingName>	
+	<Desc>可以将指定物品摆放在置物台上。</Desc>
+	<Tags>
+		<Tag Name="ItemShelf" Level="1"/>
+	</Tags>
+	<Frags>			
+		<li Frag="Cloud" />
+	</Frags>
+	<BlockLight>0</BlockLight>
+	<ShadowSize>
+		<x>0.8</x>
+		<y>1.5</y>
+	</ShadowSize>
+	<ColliderKind>Across</ColliderKind>  
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[3],
+		</Data>
+		<Offset>
+			<y>0.25</y>
+			<x>0</x>
+		</Offset>
+	</Collider>
+	
+	<Flammability>
+		<Flammability>0</Flammability>
+	</Flammability>
+	<Building>
+		<Perfab>Building/Prefabs/ItemShelf</Perfab>
+		<HelperClass>BuildingHelperItemShelf</HelperClass>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>4</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>3.5</x>
+			<y>4</y>
+			<z>1</z>
+		</SnowRenderData>		
+	</Building>
+	
+	<Element>
+		<Kind>Jin</Kind>
+		<Value>25</Value>         
+		<Radius>4</Radius>
+		<Failing>5</Failing>
+		<FailRadius>2</FailRadius>
+	</Element>
+	
+	<Ling>
+		<AddionLing>25</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	
+	</ThingDef>
+	
+	<ThingDef Type="Building" Name="BaiHeHuaXian_JuLingTai_Mu" Parent="OrnamentBase">
+	<TexPath>res\Sprs\buildingnew\building_zhiwutai01</TexPath>
+	<TexScale>0.75</TexScale>
+	<NoElementKind>1</NoElementKind>
+	<ThingName>百合花仙·聚灵台·木</ThingName>	
+	<Desc>可以将指定物品摆放在置物台上。</Desc>
+	<Tags>
+		<Tag Name="ItemShelf" Level="1"/>
+	</Tags>
+	<Frags>			
+		<li Frag="Cloud" />
+	</Frags>
+	<BlockLight>0</BlockLight>
+	<ShadowSize>
+		<x>0.8</x>
+		<y>1.5</y>
+	</ShadowSize>
+	<ColliderKind>Across</ColliderKind>  
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[3],
+		</Data>
+		<Offset>
+			<y>0.25</y>
+			<x>0</x>
+		</Offset>
+	</Collider>
+	
+	<Flammability>
+		<Flammability>0</Flammability>
+	</Flammability>
+	<Building>
+		<Perfab>Building/Prefabs/ItemShelf</Perfab>
+		<HelperClass>BuildingHelperItemShelf</HelperClass>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>4</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>3.5</x>
+			<y>4</y>
+			<z>1</z>
+		</SnowRenderData>		
+	</Building>
+	
+	<Element>
+		<Kind>Mu</Kind>
+		<Value>25</Value>         
+		<Radius>4</Radius>
+		<Failing>5</Failing>
+		<FailRadius>2</FailRadius>
+	</Element>
+	
+	<Ling>
+		<AddionLing>25</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	
+	</ThingDef>
+	
+	<ThingDef Type="Building" Name="BaiHeHuaXian_JuLingTai_Shui" Parent="OrnamentBase">
+	<TexPath>res\Sprs\buildingnew\building_zhiwutai01</TexPath>
+	<TexScale>0.75</TexScale>
+	<NoElementKind>1</NoElementKind>
+	<ThingName>百合花仙·聚灵台·水</ThingName>	
+	<Desc>可以将指定物品摆放在置物台上。</Desc>
+	<Tags>
+		<Tag Name="ItemShelf" Level="1"/>
+	</Tags>
+	<Frags>			
+		<li Frag="Cloud" />
+	</Frags>
+	<BlockLight>0</BlockLight>
+	<ShadowSize>
+		<x>0.8</x>
+		<y>1.5</y>
+	</ShadowSize>
+	<ColliderKind>Across</ColliderKind>  
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[3],
+		</Data>
+		<Offset>
+			<y>0.25</y>
+			<x>0</x>
+		</Offset>
+	</Collider>
+	
+	<Flammability>
+		<Flammability>0</Flammability>
+	</Flammability>
+	<Building>
+		<Perfab>Building/Prefabs/ItemShelf</Perfab>
+		<HelperClass>BuildingHelperItemShelf</HelperClass>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>4</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>3.5</x>
+			<y>4</y>
+			<z>1</z>
+		</SnowRenderData>		
+	</Building>
+	
+	<Element>
+		<Kind>Shui</Kind>
+		<Value>25</Value>         
+		<Radius>4</Radius>
+		<Failing>5</Failing>
+		<FailRadius>2</FailRadius>
+	</Element>
+	
+	<Ling>
+		<AddionLing>25</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	
+	</ThingDef>
+	
+	<ThingDef Type="Building" Name="BaiHeHuaXian_JuLingTai_Huo" Parent="OrnamentBase">
+	<TexPath>res\Sprs\buildingnew\building_zhiwutai01</TexPath>
+	<TexScale>0.75</TexScale>
+	<NoElementKind>1</NoElementKind>
+	<ThingName>百合花仙·聚灵台·火</ThingName>	
+	<Desc>可以将指定物品摆放在置物台上。</Desc>
+	<Tags>
+		<Tag Name="ItemShelf" Level="1"/>
+	</Tags>
+	<Frags>			
+		<li Frag="Cloud" />
+	</Frags>
+	<BlockLight>0</BlockLight>
+	<ShadowSize>
+		<x>0.8</x>
+		<y>1.5</y>
+	</ShadowSize>
+	<ColliderKind>Across</ColliderKind>  
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[3],
+		</Data>
+		<Offset>
+			<y>0.25</y>
+			<x>0</x>
+		</Offset>
+	</Collider>
+	
+	<Flammability>
+		<Flammability>0</Flammability>
+	</Flammability>
+	<Building>
+		<Perfab>Building/Prefabs/ItemShelf</Perfab>
+		<HelperClass>BuildingHelperItemShelf</HelperClass>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>4</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>3.5</x>
+			<y>4</y>
+			<z>1</z>
+		</SnowRenderData>		
+	</Building>
+	
+	<Element>
+		<Kind>Huo</Kind>
+		<Value>25</Value>         
+		<Radius>4</Radius>
+		<Failing>5</Failing>
+		<FailRadius>2</FailRadius>
+	</Element>
+	
+	<Ling>
+		<AddionLing>25</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	
+	</ThingDef>
+	
+	<ThingDef Type="Building" Name="BaiHeHuaXian_JuLingTai_Tu" Parent="OrnamentBase">
+	<TexPath>res\Sprs\buildingnew\building_zhiwutai01</TexPath>
+	<TexScale>0.75</TexScale>
+	<NoElementKind>1</NoElementKind>
+	<ThingName>百合花仙·聚灵台·土</ThingName>	
+	<Desc>可以将指定物品摆放在置物台上。</Desc>
+	<Tags>
+		<Tag Name="ItemShelf" Level="1"/>
+	</Tags>
+	<Frags>			
+		<li Frag="Cloud" />
+	</Frags>
+	<BlockLight>0</BlockLight>
+	<ShadowSize>
+		<x>0.8</x>
+		<y>1.5</y>
+	</ShadowSize>
+	<ColliderKind>Across</ColliderKind>  
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[3],
+		</Data>
+		<Offset>
+			<y>0.25</y>
+			<x>0</x>
+		</Offset>
+	</Collider>
+	
+	<Flammability>
+		<Flammability>0</Flammability>
+	</Flammability>
+	<Building>
+		<Perfab>Building/Prefabs/ItemShelf</Perfab>
+		<HelperClass>BuildingHelperItemShelf</HelperClass>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>4</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>3.5</x>
+			<y>4</y>
+			<z>1</z>
+		</SnowRenderData>		
+	</Building>
+	
+	<Element>
+		<Kind>Tu</Kind>
+		<Value>25</Value>         
+		<Radius>4</Radius>
+		<Failing>5</Failing>
+		<FailRadius>2</FailRadius>
+	</Element>
+	
+	<Ling>
+		<AddionLing>25</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	
+	</ThingDef>
+	
+		<ThingDef Type="Building" Name="BaiHeHuaXian_JuLingTai_None" Parent="OrnamentBase">
+	<TexPath>res\Sprs\buildingnew\building_zhiwutai01</TexPath>
+	<TexScale>0.75</TexScale>
+	<NoElementKind>1</NoElementKind>
+	<ThingName>百合花仙·聚灵台·无</ThingName>	
+	<Desc>可以将指定物品摆放在置物台上。</Desc>
+	<Tags>
+		<Tag Name="ItemShelf" Level="1"/>
+	</Tags>
+	<Frags>			
+		<li Frag="Cloud" />
+	</Frags>
+	<BlockLight>0</BlockLight>
+	<ShadowSize>
+		<x>0.8</x>
+		<y>1.5</y>
+	</ShadowSize>
+	<ColliderKind>Across</ColliderKind>  
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[3],
+		</Data>
+		<Offset>
+			<y>0.25</y>
+			<x>0</x>
+		</Offset>
+	</Collider>
+	
+	<Flammability>
+		<Flammability>0</Flammability>
+	</Flammability>
+	<Building>
+		<Perfab>Building/Prefabs/ItemShelf</Perfab>
+		<HelperClass>BuildingHelperItemShelf</HelperClass>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>4</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>3.5</x>
+			<y>4</y>
+			<z>1</z>
+		</SnowRenderData>		
+	</Building>
+	
+	<Element>
+		<Kind>None</Kind>
+		<Value>25</Value>         
+		<Radius>4</Radius>
+		<Failing>5</Failing>
+		<FailRadius>2</FailRadius>
+	</Element>
+	
+	<Ling>
+		<AddionLing>25</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+	</Ling>
+	
+	</ThingDef>
+</List></ThingDefs>

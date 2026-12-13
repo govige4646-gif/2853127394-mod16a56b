@@ -1,0 +1,104 @@
+<RelationDefs><List>
+		<Relation Name="BaiHeHuaXian_BaiHeFuFu">
+		<AutoGentrate>1</AutoGentrate>
+		<DisplayNameF>妻子（百合花仙）</DisplayNameF>
+		<DisplayNameM>丈夫</DisplayNameM>
+		<Links>
+			<li From="SELF"		To="BaiHeHuaXian_BaiHeFuFu"/>
+			<li From="BaiHeHuaXian_HaiZi"	To="BaiHeHuaXian_HaiZi"/>
+		</Links>
+		<InCache>0.1</InCache>
+		<FitRelation>
+			<li>None</li>
+		</FitRelation>
+			
+		<BanRelation>	
+			<li>Lover</li>		
+		</BanRelation>
+		
+		<Favour>BaiHeHuaXian_JiaReng</Favour>
+		<SingleType>Only</SingleType>
+		<OppositeSex>0</OppositeSex>
+		<AgeMin>14</AgeMin>
+		<AgeOffsetMin>-5</AgeOffsetMin>
+		<AgeOffsetMax>10</AgeOffsetMax>
+	</Relation>
+	
+	<Relation Name="BaiHeHuaXian_HaiZi" Opposite="BaiHeHuaXian_MuQing">
+		<AutoGentrate>1</AutoGentrate>
+		<DisplayNameF>女儿（百合花仙）</DisplayNameF>
+		<DisplayNameM>儿子</DisplayNameM>
+		<ChangeName>1</ChangeName>
+		<InCache>2</InCache>
+		<Favour>BaiHeHuaXian_JiaReng</Favour>
+		<Links>
+			<li From="SELF"		To="BaiHeHuaXian_MuQing"/>
+			<li From="BaiHeHuaXian_BaiHeFuFu"	To="BaiHeHuaXian_MuQing"/>
+			<li From="BaiHeHuaXian_HaiZi"	To="BaiHeHuaXian_JieMei"/>
+		</Links>
+		<FitRelation>
+			<li>None</li>
+		</FitRelation>
+		<AgeMin>0</AgeMin>
+		<AgeOffsetMin>-30</AgeOffsetMin>
+		<AgeOffsetMax>-12</AgeOffsetMax>
+	</Relation>
+	
+	<Relation Name="BaiHeHuaXian_JieMei">
+		<AutoGentrate>1</AutoGentrate>
+		<DisplayNameF>姐姐（百合花仙）,妹妹（百合花仙）</DisplayNameF>
+		<DisplayNameM>哥哥,弟弟</DisplayNameM>
+		<ChangeName>0.5</ChangeName>
+		<Favour>BaiHeHuaXian_JiaReng</Favour>
+		<InCache>0.1</InCache>
+		<FitRelation>
+			<li>None</li>
+		</FitRelation>
+		<Links>
+			<li From="SELF"		To="BaiHeHuaXian_JieMei"/>
+			<li From="BaiHeHuaXian_JieMei"	To="BaiHeHuaXian_JieMei"/>
+			<li From="BaiHeHuaXian_MuQing"	To="BaiHeHuaXian_MuQing"/>
+		</Links>
+		<AgeMin>0</AgeMin>
+		<AgeOffsetMin>-10</AgeOffsetMin>
+		<AgeOffsetMax>10</AgeOffsetMax>
+	</Relation>
+	
+	<Relation Name="BaiHeHuaXian_MuQing" Opposite="BaiHeHuaXian_HaiZi">
+		<AutoGentrate>1</AutoGentrate>
+		<DisplayNameF>母亲（百合花仙）</DisplayNameF>
+		<DisplayNameM>父亲</DisplayNameM>
+		<Favour>BaiHeHuaXian_JiaReng</Favour>
+		<InCache>0.2</InCache>
+		<FitRelation>
+			<li>None</li>
+		</FitRelation>
+		<Links>
+			<li From="SELF"		To="BaiHeHuaXian_HaiZi"/>
+			<li From="BaiHeHuaXian_JieMei"	To="BaiHeHuaXian_HaiZi"/>
+			<li From="BaiHeHuaXian_MuQing"	To="BaiHeHuaXian_BaiHeFuFu"/>
+		</Links>
+
+		<SingleType>SexOnly</SingleType>
+		<OppositeSex>0</OppositeSex>
+		<AgeMin>20</AgeMin>
+		<AgeOffsetMin>14</AgeOffsetMin>
+		<AgeOffsetMax>30</AgeOffsetMax>
+	</Relation>
+	
+	<Relation Name="BaiHeHuaXian_JiYou"> <!--姬友-->
+		<AutoGentrate>1</AutoGentrate>
+		<DisplayNameF>姬友（百合花仙）</DisplayNameF>
+		<DisplayNameM>滚</DisplayNameM>
+		<Links>
+			<li From="SELF"		To="BaiHeHuaXian_JiYou"/>
+		</Links>
+		<InCache>0.1</InCache>
+		<FitRelation>
+			<li>None</li>
+		</FitRelation>
+		<Favour>BaiHeHuaXian_JiYou</Favour>
+		<OppositeSex>0</OppositeSex>
+		<AgeMin>12</AgeMin>
+	</Relation>
+</List></RelationDefs>

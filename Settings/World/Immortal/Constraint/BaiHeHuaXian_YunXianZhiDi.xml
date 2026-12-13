@@ -1,0 +1,68 @@
+<Defs><List>
+
+	
+	<Def Name="DEnv">
+		<Selector>
+			<li>NoDEnv</li>
+			<li>Valley</li>
+			<li>Forest</li>
+			<li>Wet</li>
+			<li>Battle</li>
+			<li>Desert</li>
+			<li>HighLand</li>
+			<li>BaiHeHuaXian_YunXianZhiDi</li>
+		</Selector>
+		<Def>NoDEnv</Def>
+	</Def>
+	
+	<Def Name="DMemento">
+		<Selector>
+			<li>NoDMemonto</li>
+			<li>HotPot</li>
+			<li>ColdHole</li>
+			<li>OuterWorld</li>
+			<li>LingShu</li>
+			<li>YinYang</li>
+			<li>DiMu</li>
+		</Selector>
+		<Def>NoDMemonto</Def>
+	</Def>
+	
+	<Def Name="DAnimal">
+		<Selector>
+			<li>NoDAnimal</li>
+			<li>Fei</li>
+			<li>Lushu</li>
+		</Selector>
+		<Def>NoDAnimal</Def>
+	</Def>
+
+	<Def Name="BaiHeHuaXian_YunXianZhiDi">
+		<DisplayName>百合花仙·蕴仙之地</DisplayName>
+		<PSet>
+			<li P="MapMakerReplace" V="BaiHeHuaXianJie" /><!--百合花仙·蕴仙之地-->
+			<li P="BrownStoneRandomCount" V="350" /><!--棕岩-->
+		</PSet>
+		<Desc>曾经有一百合花，于此化妖，修炼，直至最后登仙，在她千年万年如一日的修炼下，再加之后面的登仙，无数灵气与最后飞升前的仙界气息的蕴养下，最终化作了一片仙土，但奇特的是，来过此地的女子便不再会对男子感兴趣，而是对芳华貌美的女子有了一种一样的情感……</Desc>
+	</Def>
+
+	<Def Name="Fei">
+		<DisplayName>蜚</DisplayName>
+		<PAnimal>
+			<li>
+				<AnimalName>Fei</AnimalName>
+				<ClusterRadius>0</ClusterRadius>
+				<ClusterCount>0</ClusterCount>
+				<Count>1</Count>
+			</li>
+		</PAnimal>
+		<PSet>
+			<li P="SeasonTempAdd_Spring" V="-25" />
+			<li P="SeasonTempAdd_Summer" V="-25" />
+			<li P="SeasonTempAdd_Autumn" V="-25" />
+			<li P="SeasonTempAdd_Winter" V="-25" />
+		</PSet>
+		<Desc>此地气候异常寒冷，吸引了蜚来此栖息。</Desc>
+	</Def>
+
+</List></Defs>

@@ -1,0 +1,196 @@
+﻿<ThingDefs><List>
+
+<ThingDef Type="Item" Name="BaiHeHuaXian_XingChenJiaoLiao" Parent="LeftoverMaterialBase">
+	<ThingName>百合花仙·星辰角料</ThingName>
+	<ElementKind>Jin</ElementKind>
+	<Desc>星辰角料。</Desc>
+	<Color>545285FF</Color>
+	<Flammability>
+		<BurningPoint>1200</BurningPoint>
+	</Flammability>
+	<Item>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_StarEssence" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>星辰</NamePrefix>
+			<RateWhenBeMain>12</RateWhenBeMain>
+			
+			<StuffTexPath>res/mattex/mtl_xingsui</StuffTexPath>
+			<ColorWhenBeFloor>545285FF</ColorWhenBeFloor>
+			<ColorWhenBeRoof>746494FF</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>1200</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>9999</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+<ThingDef Type="Item" Name="BaiHeHuaXian_JianMutover" Parent="LeftoverMaterialBase">
+	<ThingName>百合花仙·建木角料</ThingName>
+	<ElementKind>Mu</ElementKind>
+	<Desc>混杂了碎梧桐木的建筑余料，可以用来铺地板或砌屋檐。</Desc>
+	<Color>A57251FF</Color>
+	<Flammability>
+		<BurningPoint>500</BurningPoint>
+	</Flammability>
+	<Item>
+		<FuelMultiplier>1</FuelMultiplier>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_ParasolWood" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>建木</NamePrefix>
+			<RateWhenBeMain>12</RateWhenBeMain>
+			
+			<StuffTexPath>res/mattex/mtl_wood2</StuffTexPath>
+			<ColorWhenBeFloor>A57251FF</ColorWhenBeFloor>
+			<ColorWhenBeRoof>EEA243FF</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>1200</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>9999</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+<ThingDef Type="Item" Name="BaiHeHuaXian_ShuangHuaJiaoLiao" Parent="LeftoverMaterialBase">
+	<ThingName>百合花仙·霜雪角料</ThingName>
+	<ElementKind>Shui</ElementKind>
+	<Desc>混杂了寒晶矿屑的建筑余料，可以用来铺地板或砌屋檐。</Desc>
+	<Color>5D6D70FF</Color>
+	<Flammability>
+		<BurningPoint>1200</BurningPoint>
+	</Flammability>
+	<Item>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_SilverRock" count = "50"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>霜雪</NamePrefix>
+			<RateWhenBeMain>12</RateWhenBeMain>
+			
+			<ColorWhenBeFloor>5D6D70FF</ColorWhenBeFloor>
+			<ColorWhenBeRoof>446E98FF</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>1200</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>9999</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+<ThingDef Type="Item" Name="BaiHeHuaXian_LieYnangJiaoLiao" Parent="LeftoverMaterialBase">
+	<ThingName>百合花仙·烈阳角料</ThingName>
+	<ElementKind>Huo</ElementKind>
+	<Desc>混杂了火铜屑的建筑余料，可以用来铺地板或砌屋檐。</Desc>
+	<Color>524030FF</Color>
+	<Flammability>
+		<BurningPoint>1200</BurningPoint>
+	</Flammability>
+	<Item>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_CopperRock" count = "50"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>烈阳</NamePrefix>
+			<RateWhenBeMain>12</RateWhenBeMain>
+			
+			<StuffTexPath>res/mattex/mtl_copper</StuffTexPath>
+			
+			<ColorWhenBeFloor>A59268FF</ColorWhenBeFloor>
+			<ColorWhenBeRoof>874345FF</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>1200</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>9999</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+<ThingDef Type="Item" Name="BaiHeHuaXian_BuTianJiaoLiao" Parent="LeftoverMaterialBase">
+	<ThingName>百合花仙·补天角料</ThingName>
+	<ElementKind>Tu</ElementKind>
+	<Desc>混杂了天柱石碎片的建筑余料，可以用来铺地板或砌屋檐。</Desc>
+	<Color>CABD8FFF</Color>
+	<Flammability>
+		<BurningPoint>800</BurningPoint>
+	</Flammability>
+	<Item>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_SkyStone" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>补天</NamePrefix>
+			<StuffTexPath>res/mattex/mtl_xianzhu</StuffTexPath>
+			<RateWhenBeMain>12</RateWhenBeMain>
+			
+			<ColorWhenBeFloor>DFCDA6FF</ColorWhenBeFloor>
+			<ColorWhenBeRoof>F0D998FF</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>1200</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>9999</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+<ThingDef Type="Item" Name="BaiHeHuaXian_ShengJingJiaoLiao" Parent="LeftoverMaterialBase">
+	<ThingName>百合花仙·神晶角料</ThingName>
+	<NoElementKind>1</NoElementKind>
+	<ElementKind>None</ElementKind>
+	<Desc>混杂了碎灵晶的建筑余料，可以用来铺地板或砌屋檐。</Desc>
+	<Color>518789FF</Color>
+	<Flammability>
+		<BurningPoint>800</BurningPoint>
+	</Flammability>
+	<Item>
+		<BeMade>
+			<WorkToMake>20</WorkToMake>
+			<Quality>0</Quality>
+			<CostItems>
+				<Item name = "Item_LingCrystal" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>神晶</NamePrefix>
+			<RateWhenBeMain>12</RateWhenBeMain>
+			
+			<ColorWhenBeFloor>518789FF</ColorWhenBeFloor>
+			<ColorWhenBeRoof>6CB1BCFF</ColorWhenBeRoof>
+			
+			<BurningPointWhenBeMain>1200</BurningPointWhenBeMain>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>100</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>9999</ElementPowerWhenBeMain>
+		</BeMaterial>
+	</Item>
+</ThingDef>
+
+</List></ThingDefs>

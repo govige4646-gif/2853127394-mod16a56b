@@ -1,0 +1,48 @@
+<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="FengShuiItem_Ta2" Parent="FengShuiItemBase">
+	<ThingName>万灵塔</ThingName>
+	<Desc>以万年灵晶雕琢的金塔，灵气逼人，可镇压风水。</Desc>
+	<TexPath>res/Sprs/object/object_ta02</TexPath>
+	<TexScale>0.5</TexScale>
+	<Rate>12</Rate>
+	<Beauty>100</Beauty>
+	<ElementKind>None</ElementKind>
+	
+	<Item Lable="Other">
+		<FuelMultiplier>1</FuelMultiplier>
+		<FabaoSuffix>塔</FabaoSuffix>
+		<PhysicalLables>
+			<li>Heavy2</li>
+			<li>Hard2</li>
+			<li>Blunt</li>
+		</PhysicalLables>
+		<Fengshui>
+			<AddV>30</AddV>
+			<ElementKind>None</ElementKind>
+			<ElementPower>0</ElementPower>
+			<RoomKind>None</RoomKind>
+			<RoomLevel>4</RoomLevel>
+			<Localtion>None</Localtion>
+			<Specials>
+				<li>10001</li>
+				<li>20000</li>
+			</Specials>
+			<Modifiers>
+				<li>SP_FSZhenWu_3</li>
+			</Modifiers>
+		</Fengshui>			
+	</Item>
+	<Ling>
+		<AddionLing>50</AddionLing>
+		<AddionRadius>7</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.03</Attenuation>
+		<Absorption>0.4</Absorption>
+		<Accommodate>200</Accommodate>
+	</Ling>
+	</ThingDef>
+	
+</List></ThingDefs>

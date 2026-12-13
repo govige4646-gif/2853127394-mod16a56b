@@ -1,0 +1,8 @@
+﻿<MainList><List>
+	<Data Kind="Builds" Unlock="3" Type="百合花仙·聚灵台"  CMDType="Build" Name="BaiHeHuaXian_JuLingTai_Jin"/>                 <!--置物台-->
+	<Data Kind="Builds" Unlock="3" Type="百合花仙·聚灵台"  CMDType="Build" Name="BaiHeHuaXian_JuLingTai_Mu"/>                 <!--置物台-->
+	<Data Kind="Builds" Unlock="3" Type="百合花仙·聚灵台"  CMDType="Build" Name="BaiHeHuaXian_JuLingTai_Shui"/>                 <!--置物台-->
+	<Data Kind="Builds" Unlock="3" Type="百合花仙·聚灵台"  CMDType="Build" Name="BaiHeHuaXian_JuLingTai_Huo"/>                 <!--置物台-->
+	<Data Kind="Builds" Unlock="3" Type="百合花仙·聚灵台"  CMDType="Build" Name="BaiHeHuaXian_JuLingTai_Tu"/>
+	<Data Kind="Builds" Unlock="3" Type="百合花仙·聚灵台"  CMDType="Build" Name="BaiHeHuaXian_JuLingTai_None"/>
+</List></MainList>

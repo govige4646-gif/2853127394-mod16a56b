@@ -1,0 +1,69 @@
+<Spells><List>	
+
+	<Spell Name="BaiHeHuaXian_BaiHuanXianWangFu">
+		<DisplayName>百合花仙·百花仙王符</DisplayName>
+		<Desc>百花仙王绘制出来的一种终极符咒，将其除了神修以外的效果全部统一了进来，并且拥有着欺瞒天地之能（降低大量道行）。</Desc>
+		<Template>Spell/main_texture_qingshen01</Template>
+		<BaseFive>1,1,1,1,1</BaseFive>
+		<Effects>
+			<li Name="MoveSpeed" AddP="1.3"/>
+			<li Name="ComfyTMin" AddV="-28"/>
+			<li Name="ToleranceTMin" AddV="-28"/>
+			<li Name="ComfyTMax" AddV="92"/>
+			<li Name="ToleranceTMax" AddV="92"/>
+			<li Name="BaseEmotionAddV" AddV="69"/>
+			<li Name="MindStateBaseValue" AddV="61"/>
+			<li Name="DeepPracticeSpeedSpecialCoefficient" AddP="0.15"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="1.6"/>
+			<li Name="RecoveryPower" AddP="0.5"/>
+			<li Name="VisionRadius" AddP="0.3"/>
+			<li Name="ExperienceFindSpeedAddV" AddV="0.5"/>
+			<li Name="FatigueConsumeConstant" AddP="-0.3"/>
+			<li Name="FatigueRecoveryConstant" AddP="0.3"/>
+			<li Name="NutritionWaterAutoRecover" AddV="0.05"/>
+			<li Name="NutritionConsumeConstant" AddP="-0.5"/>
+			<li Name="WaterConsumeConstant" AddP="-0.5"/>
+			<li Name="ExperiencePrestigeAddP" AddV="-0.4"/>
+			<li Name="HappyConsumeConstant" AddP="-0.6"/>
+			<li Name="IntelligenceSkillEXPConstant" AddP="0.15"/>
+			<li Name="NpcFight_BaseHitChance" AddV="0.4"/>
+			<li Name="NpcFight_BaseDodgeChance" AddV="0.2"/>
+			<li Name="PainTolerance" AddP="0.5"/>
+			<li Name="MadeQualityAddValue" AddV="0.02"/>
+			<li Name="PlantHarvestYieldEfficiency" AddP="0.9"/>
+			<li Name="ButcherYieldEfficiency" AddP="0.9"/>
+			<li Name="TreatmentExpectQuality" AddP="0.5"/>
+			<li Name="TreatSuccessChance" AddP="0.5"/>
+			<li Name="PracticeRateAddPFromDan" AddP="0.2"/>
+			<li Name="FabaoMake_SuccessRateAddV" AddV="0.15"/>
+			<li Name="FabaoMake_LingInheritRateAddV" AddV="0.15"/>
+			<li Name="DanMake_SuccessRateAddV" AddV="0.15"/>
+			<li Name="DanMake_YieldAddP" AddV="0.2"/>
+			<li Name="MaxAge" AddV="10"/>
+			<li Name="NpcFight_ShieldConversionRate" AddV="0.3"/>
+			<li Name="Barrier" LevelOver="1"/>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="0.06"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="0.06"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="0.06"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.06"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="0.06"/>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="7"/>
+			<li Name="Fabao" LevelOver="1"/>
+			<li Name="NpcFight_FabaoLingRecoverK" AddV="1"/>
+			<li Name="NpcFight_FabaoPowerAddP" BAddP="0.05"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="2"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="2"/>
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddP="0.5"/>
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddP="0.5"/>
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddP="0.3"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddP="0.3"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddP="2"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="5"/>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="5"/>
+			<li Name="FightSkill" LevelOver="1"/>
+			<li Name="NpcFight_SpellPowerAddP" BAddP="0.1"/>
+			<li Name="AbilityLvAddV" AddV="-68"/>
+			<li Name="PotentialOfBasepracticeAddValue" AddV="1"/>
+		</Effects>
+	</Spell>
+</List>	</Spells>

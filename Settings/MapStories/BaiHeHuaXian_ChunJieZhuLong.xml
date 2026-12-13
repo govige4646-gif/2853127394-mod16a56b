@@ -1,0 +1,94 @@
+<Stories><List>	
+	
+	<Story Name="Story_ZhuLongXuYuan_3">
+		<DisplayName>许愿仙甲灵裳</DisplayName>
+		<Desc>受异界天道的影响，本方世界天道也发生了一些临时性的改变。甚至阴阳之道的化身烛龙都变得不再狂躁，且对来自异界的一种叫硬币的金属圆片十分感兴趣。这枚硬币凝聚了许多对鲜衣新服的渴望，烛龙可借此物上的心愿之力为你具现一套仙甲灵裳。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>可助护御周身之衣甲</Display>
+				<OKResult>me:DropAwardItem("Item_SP_Clothes1",1,"Item_SPStuffCategories_1",-1,1);me:DropAwardItem("Item_SP_Trousers1",1,"Item_SPStuffCategories_1",-1,1);</OKResult>
+			</li>
+			<li>
+				<Display>可助凝法施术之衣甲</Display>
+				<OKResult>me:DropAwardItem("Item_SP_Clothes2",1,"Item_SPStuffCategories_1",-1,1);me:DropAwardItem("Item_SP_Trousers2",1,"Item_SPStuffCategories_1",-1,1);</OKResult>
+			</li>
+			<li>
+				<Display>可助御物合器之衣甲</Display>
+				<OKResult>me:DropAwardItem("Item_SP_Clothes3",1,"Item_SPStuffCategories_1",-1,1);me:DropAwardItem("Item_SP_Trousers3",1,"Item_SPStuffCategories_1",-1,1);</OKResult>
+			</li>
+			<li>
+				<Display>可助遮掩天道之衣甲</Display>
+				<OKResult>me:DropAwardItem("Item_SP_Clothes4",1,"Item_SPStuffCategories_1",-1,1);me:DropAwardItem("Item_SP_Trousers4",1,"Item_SPStuffCategories_1",-1,1);</OKResult>
+			</li>
+			<li>
+				<Display>可助除魔清心之衣甲</Display>
+				<OKResult>me:DropAwardItem("Item_SP_Clothes5",1,"Item_SPStuffCategories_1",-1,1);me:DropAwardItem("Item_SP_Trousers5",1,"Item_SPStuffCategories_1",-1,1);</OKResult>
+			</li>
+			<li>
+				<Display>可助护御周身之裙裳</Display>
+				<OKResult>me:DropAwardItem("Item_SP_Clothes7",1,"Item_SPStuffCategories_1",-1,1);me:DropAwardItem("Item_SP_Trousers7",1,"Item_SPStuffCategories_1",-1,1);</OKResult>
+			</li>
+			<li>
+				<Display>可助凝法施术之裙裳</Display>
+				<OKResult>me:DropAwardItem("Item_SP_Clothes9",1,"Item_SPStuffCategories_1",-1,1);me:DropAwardItem("Item_SP_Trousers9",1,"Item_SPStuffCategories_1",-1,1);</OKResult>
+			</li>
+			<li>
+				<Display>可助御物合器之裙裳</Display>
+				<OKResult>me:DropAwardItem("Item_SP_Clothes6",1,"Item_SPStuffCategories_1",-1,1);me:DropAwardItem("Item_SP_Trousers6",1,"Item_SPStuffCategories_1",-1,1);</OKResult>
+			</li>
+			<li>
+				<Display>可助遮掩天道之裙裳</Display>
+				<OKResult>me:DropAwardItem("Item_SP_Clothes8",1,"Item_SPStuffCategories_1",-1,1);me:DropAwardItem("Item_SP_Trousers8",1,"Item_SPStuffCategories_1",-1,1);</OKResult>
+			</li>
+			<li>
+				<Display>可助除魔清心之裙裳</Display>
+				<OKResult>me:DropAwardItem("Item_SP_Clothes10",1,"Item_SPStuffCategories_1",-1,1);me:DropAwardItem("Item_SP_Trousers10",1,"Item_SPStuffCategories_1",-1,1);</OKResult>
+			</li>
+			<li>
+				<Display>来自花仙宫的裙裳（只有女性的！）</Display>
+				<OKResult>me:DropAwardItem("BaiHeHuaXian_BaiHuaXianQun",3,"Item_SPStuffCategories_1",-1,1);me:DropAwardItem("BaiHeHuaXian_BaiHuaXianYi",3,"Item_SPStuffCategories_1",-1,1);</OKResult>
+			</li>
+			<li>
+				<Display>不要了，我孝敬天道不求回报！</Display>
+				<OKResult>me:AddMsg(XT("[NAME]表示自己孝敬天道，不求回报，不需要许什么愿望！然后洒然离去！"));me:SetWorldFlag(999,me:GetWorldFlag(999)+1);</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	
+	<Story Name="Story_Item_ChunYangWuJiGong">
+		<DisplayName>参悟秘籍</DisplayName>
+		<Desc>尝试参悟这本秘籍。</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>正练</Display>
+				<OKResult><![CDATA[	
+				if me:IsLearnedEsoteric("Gong13_Esoterica_30") == false and me:IsLearnedEsoteric("Gong13_Esoterica_31") == false then
+					me:AddMsg(XT("[NAME]尝试正练这本秘籍。"));me:LearnEsoteric("Gong13_Esoterica_30")
+				elseif me:IsLearnedEsoteric("Gong13_Esoterica_30") == true then
+					me:AddMsg(XT("[NAME]已经学会了正练之法。"));
+				end
+				]]>		
+				</OKResult>
+				
+			</li>
+			<li>
+				<Display>逆练</Display>
+				<OKResult><![CDATA[	
+				if me:IsLearnedEsoteric("Gong13_Esoterica_30") == false and me:IsLearnedEsoteric("Gong13_Esoterica_31") == false then
+					me:AddMsg(XT("[NAME]尝试逆练这本秘籍。"));me:LearnEsoteric("Gong13_Esoterica_31")
+				elseif me:IsLearnedEsoteric("Gong13_Esoterica_31") == true then
+					me:AddMsg(XT("[NAME]已经学会了逆练之法。"));
+				end
+				]]>		
+				</OKResult>
+			</li>
+			<li>
+				<Display>算了</Display>
+				<OKResult>me:AddMsg(XT("[NAME]想了想，还是决定不参悟这本秘籍了。"));</OKResult>
+			</li>
+		</Selections>
+	</Story>
+</List></Stories>

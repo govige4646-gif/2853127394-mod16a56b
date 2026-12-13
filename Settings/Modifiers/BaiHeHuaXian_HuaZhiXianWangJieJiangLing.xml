@@ -1,0 +1,12 @@
+<ModifierDefs><List>
+	<Modifier Name="BaiHeHuaXian_HuaZhiXianWangJieJiangLing" Type="Normal">
+		<DisplayName>花仙王界降临</DisplayName>
+		<Desc></Desc>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Moods>
+			<li>BaiHeHuaXian_HuaZhiXianWangJieJiangLing</li>
+		</Moods>
+	</Modifier> 
+</List></ModifierDefs>

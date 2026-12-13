@@ -1,0 +1,67 @@
+﻿<Weathers><List>
+	<!--<Weather Name="TestWeather">
+		<DisplayName>测试天气</DisplayName>
+		<Kind>Test</Kind>
+		<ClassName></ClassName>
+		<Modifier>SysExploreModifier</Modifier>
+		<DurationMin>0.1</DurationMin>
+		<DurationMax>0.2</DurationMax>
+		<SunColor>FF0000FF</SunColor>			
+	
+		<Thunder>0.2</Thunder>
+		<ShowKind>Rain</ShowKind>
+		<ShowWeight>0.2</ShowWeight>
+		<Season>
+			<li>Spring</li>
+			<li>Summer</li>
+		</Season>	
+		
+		<MapEffect>
+			<li Name="IntensityOfFire" Value="-1"/>
+			<li Name="LightAddP" Value="-0.4"/>
+			<li Name="TempAddV" Value="10"/>
+			
+			<li Name="FertilityAddP" Value="0.5"/>
+			<li Name="LingAddtionAddV" Value="100"/>
+			<li Name="JinAddP" Value="0"/>	
+			<li Name="MuAddP" Value="0"/>	
+			<li Name="ShuiAddP" Value="0"/>	
+			<li Name="HuoAddP" Value="0"/>	
+			<li Name="TuAddP" Value="0"/>	
+		</MapEffect>
+	</Weather>-->
+	
+	
+	
+	<!--常规天气-->
+	<Weather Name="BaiHeHuaXian_HuaZhiXianWangJieJiangLing">
+		<DisplayName>花之仙王界降临</DisplayName>
+		<StoryDesc>花之仙王界降临</StoryDesc>
+		<TempMin>5</TempMin>
+		<Icon>res/Sprs/ui/icon_dayu01</Icon>
+		<Kind>Type4</Kind>
+		<ClassName></ClassName>
+		<Modifier>BaiHeHuaXian_HuaZhiXianWangJieJiangLing</Modifier>
+		<DurationMin>112</DurationMin>
+		<DurationMax>112</DurationMax>
+		<SunColor>3E71A300</SunColor>			
+	
+		<Thunder>0</Thunder>
+		<ShowKind>Rain</ShowKind>
+		<ShowWeight>0.6</ShowWeight>
+		<Season>
+			<li>Spring</li>
+			<li>Summer</li>
+			<li>Autumn</li>
+			<li>Winter</li>
+		</Season>	
+		
+		<MapEffect>
+			<li Name="IntensityOfFire" Value="-0.8"/>
+			<li Name="TempAddV" Value="-5"/>
+			<li Name="FertilityAddP" Value="1"/>
+			<li Name="LingAddtionAddV" Value="648"/>
+		</MapEffect>
+	</Weather>
+
+</List></Weathers>

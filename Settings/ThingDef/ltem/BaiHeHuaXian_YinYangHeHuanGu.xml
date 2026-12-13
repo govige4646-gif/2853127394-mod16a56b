@@ -1,0 +1,51 @@
+﻿<ThingDefs><List>
+	
+	<ThingDef Type="Item" Name="BaiHeHuaXian_YinYangHeHuanGu" Parent="MiBaoBase">
+	<ThingName>百合花仙·阴阳合欢蛊</ThingName>
+	<TexPath>Spr\Object\BaiHeHuaXian_YinYangHeHuanGu_LingTai.png</TexPath>	
+	<FabaoTexPath>Spr\Object\BaiHeHuaXian_YinYangHeHuanGu_FaBao.png</FabaoTexPath>	
+	<Desc>合欢宗秘宝，传说中的天成神蛊，由于此蛊只于文献所见，后被百合花仙宫宫主所寻得，通过其秘法演练，化作了一件无比强大的花仙王兵！</Desc>
+	<ElementKind>None</ElementKind>
+	<Rate>24</Rate>
+	<Item Kind="Equipment">
+		<PhysicalLables>
+			<li>BaiHuaWangBing</li> <!--仙王兵-->
+		</PhysicalLables>
+		<Fabao>
+			<ActiveCondition>
+				 <Condition eventid = "Carry" des = "由年轻女性携带" needday = "0" sex = "2" age = "0,24"/>
+			</ActiveCondition>
+			<SpecialAbility>
+				<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoFlySpeedAddP" fParam2="1.0" nParam1="1" Desc="从根本上提高自身法宝飞行速度30%。"/>
+				<Ability Kind="HitCountAddMirror" nParam1="6" nParam2="12" fParam1="12" Desc="每攻击6次，产生12道分形，持续12秒。"/>
+				<Ability Kind="NotRaceDamageUp" sParam1="Human" fParam1="4" Desc="攻击异族（非人族）可以造成5倍伤害。"/>
+			    <Ability Kind="RaceEquipDamageUp" sParam1="Human" fParam1="1" Desc="人族装备可以造成2倍伤害。"/>
+				<Ability Kind="HitCountAddSubColdDown" nParam1="2" fParam1="1" Desc="每2次攻击会减少1秒技能CD。"/>
+				<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Shui" Desc="对水属性目标伤害加深100%"/>
+				<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Jin" Desc="对金属性目标伤害加深100%"/>
+				<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Huo" Desc="对火属性目标伤害加深100%"/>
+				<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Tu" Desc="对土属性目标伤害加深100%"/>
+				<Ability Kind="AtkRateDamageAddp" fParam1="1" fParam2="1" nParam1="0" sParam1="Mu" Desc="对木属性目标伤害加深100%"/>
+				<Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="以破碎为代价，抵挡一次死亡并恢复所有伤害。" />
+			</SpecialAbility>
+		</Fabao>
+		<BeMade>
+			<WorkToMake>500</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<CostStuffCount>4</CostStuffCount><!--需要数量-->
+			<CostItems>
+				<Item name = "Item_JinEssence" count = "1"/>
+				<Item name = "Item_MuEssence" count = "1"/>
+				<Item name = "Item_ShuiEssence" count = "1"/>
+				<Item name = "Item_HuoEssence" count = "1"/>
+				<Item name = "Item_TuEssence" count = "1"/>
+			</CostItems>
+		</BeMade> 
+	</Item>
+	<Element>
+		<Kind>None</Kind>
+	</Element>
+	</ThingDef>
+	
+</List></ThingDefs>
